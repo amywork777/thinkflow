@@ -7,3 +7,5 @@ results/*.npy
 results/*.npz
 research_runs/
 .cache/
+
+*.log
