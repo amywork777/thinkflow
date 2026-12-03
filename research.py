@@ -17,6 +17,14 @@ def record(row):
  with open(P/'experiment_results.jsonl','a') as f:f.write(json.dumps(row)+'\n')
  with open(P/'EXPERIMENTS.md','a') as f:f.write('\n## '+row['id']+'\n```json\n'+json.dumps(row,indent=2)+'\n```\n')
  print(json.dumps(row),flush=True)
+def skip_completed(ident):
+ """Protect recorded results; --resume skips only successful, completed runs."""
+ import sys
+ log=P/'experiment_results.jsonl'
+ done=log.exists() and any(json.loads(line).get('id')==ident and 'test' in json.loads(line) for line in log.read_text().splitlines())
+ if not done:return False
+ if '--resume' not in sys.argv:raise FileExistsError(f'{ident} already completed; use --resume or a fresh output directory')
+ print('Resume: keeping completed',ident,flush=True);return True
 class Encoder(nn.Module):
  def __init__(self,kind):
   super().__init__();self.kind=kind

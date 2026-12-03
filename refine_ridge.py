@@ -5,6 +5,7 @@ montages=json.loads((P/'hardware/montages.json').read_text());channels=montages[
 for montage in ['lab17','cyton8','ganglion4']:
  for regime in ['within','cross']:
   for sub in range(1,11):
+   if skip_completed(f'W-{montage}-{regime}-{sub:02d}'):continue
    sources=[s for s in range(1,11) if s!=sub] if regime=='cross' else [sub];vsub=sources[-1] if regime=='cross' else sub;fit=sources[:-1] if regime=='cross' else sources
    ix=[channels.index(n) for n in montages[montage]];blocks=[];ys=[]
    for src in fit:

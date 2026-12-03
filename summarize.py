@@ -3,6 +3,7 @@ import json,collections
 from pathlib import Path
 import numpy as np
 P=Path(__file__).parent;rows=[json.loads(l) for l in (P/'experiment_results.jsonl').read_text().splitlines()];groups=collections.defaultdict(list)
+(P/'results/architecture-search.json').write_text(json.dumps([r for r in rows if r['id'].startswith('N-')],indent=2))
 for r in rows:
  if 'test' not in r:continue
  key=(r['model'],r['regime'],r.get('target','selected'),r.get('montage','lab17'))

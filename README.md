@@ -32,7 +32,7 @@ The personal experiment presents four randomized word cues, trains on early bloc
 3. Retrieves candidate concepts and emits provenance-tagged JSON. Similarities are not calibrated probabilities. Categories are metadata of retrieved concepts; unsupported attributes remain null.
 4. Optionally verbalizes the JSON using a local Qwen language model. Unvalidated generated prose is kept separate from a constrained fallback; the LLM adds no neural evidence.
 
-The encoder comparisons include an MLP, compact EEGNet-style and NICE-style temporal/spatial convolutions, and a temporal transformer. These are original compact implementations, **not exact ATM/NICE reproductions or pretrained EEG models**. Augmentation uses channel dropout and Gaussian noise. The study also includes source-subject ensembles, CLIP target centering/whitening, sparse-channel ablations, and a full-100-Hz temporal-resolution refinement using memory-bounded sufficient statistics.
+The encoder comparisons include an MLP, compact EEGNet-style and NICE-style temporal/spatial convolutions, and a temporal transformer. These are original compact implementations, **not exact ATM/NICE reproductions or pretrained EEG models**. Augmentation uses channel dropout and Gaussian noise. The eight subject-1 model/augmentation comparisons are preserved separately in `results/architecture-search.json`; the selected architecture is then evaluated across all participants. The study also includes source-subject ensembles, CLIP target centering/whitening, sparse-channel ablations, and a full-100-Hz temporal-resolution refinement using memory-bounded sufficient statistics.
 
 ## Results and evaluation
 
@@ -74,7 +74,7 @@ sh download.sh research
 .venv/bin/python make_report.py
 ```
 
-The two verified archives total about 2.9 GB, with additional space for extracted EEG, cached CLIP/LLM weights and checkpoints. Images are representative CC0 concept targets. `research_runs/`, `data/`, `.cache/`, `.venv/` and `sessions/` are excluded from Git. Existing run IDs are protected against overwrite; `run_suite.py --resume` skips completed IDs after an interruption. Use a fresh checkout/data directory or new IDs for deliberate reruns. The numerical validation histories are publishable; raw EEG and model binaries remain local.
+The two verified archives total about 2.9 GB, with additional space for extracted EEG, cached CLIP/LLM weights and checkpoints. Images are representative CC0 concept targets. `research_runs/`, `data/`, `.cache/`, `.venv/` and `sessions/` are excluded from Git. Existing run IDs are protected against overwrite; `--resume` on `run_suite.py`, `ensemble.py`, `refine_ridge.py` or `highres_ridge.py` skips completed IDs after an interruption. Partial, unrecorded run directories require inspection before rerunning; they are never silently overwritten. Use a fresh checkout/data directory or new IDs for deliberate reruns. The numerical validation histories are publishable; raw EEG and model binaries remain local.
 
 For one experiment: `python research.py --id MY_RUN --model nice --target joint --subject 1 --augment`. For recorded inference: `python infer_research.py --model research_runs/R-joint-within-01/model.pt --epoch YOUR_PREPROCESSED_17x100.npy`. A raw consumer capture cannot substitute for the preprocessed lab epoch.
 

@@ -9,6 +9,7 @@ def subject_dev(sub,classes):
  rr=[r for r in labels if int(r['subject'])==sub and names.index(r['concept']) in classes];return torch.tensor(high(dev[sub-1,[int(r['trial']) for r in rr]])),np.array([names.index(r['concept']) for r in rr])
 for regime in ['within','cross']:
  for sub in range(1,11):
+  if skip_completed(f'H-full100hz-{regime}-{sub:02d}'):continue
   ident=f'H-full100hz-{regime}-{sub:02d}';start=time.time();m=torch.load(P/f'research_runs/W-lab17-{regime}-{sub:02d}/model.pt',weights_only=True);e=m['embedding'];sources=[s for s in range(1,11) if s!=sub] if regime=='cross' else [sub];vsub=sources[-1] if regime=='cross' else sub;fit=sources[:-1] if regime=='cross' else sources
   n=0;sx=torch.zeros(1360);sy=torch.zeros(512);xx=torch.zeros(1360,1360);xy=torch.zeros(1360,512)
   for src in fit:

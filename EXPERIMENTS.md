@@ -3687,3 +3687,150 @@ Synthetic NICE-style training batches, 256 examples, 20 timed batches after warm
   "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
 }
 ```
+
+## F-nice-cross-04
+```json
+{
+  "id": "F-nice-cross-04",
+  "model": "nice",
+  "target": "joint",
+  "regime": "cross",
+  "subject": 4,
+  "training_subjects": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 100320,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.05999999865889549,
+  "selected": {
+    "epoch": 5
+  },
+  "test": {
+    "top1": 0.05700000002980232,
+    "top5": 0.2029999941587448,
+    "top10": 0.32199999690055847
+  },
+  "shuffled": {
+    "top1": 0.00800000037997961,
+    "top5": 0.04800000041723251,
+    "top10": 0.10400000214576721
+  },
+  "seconds": 248.5532569885254,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
+
+## F-nice-cross-05
+```json
+{
+  "id": "F-nice-cross-05",
+  "model": "nice",
+  "target": "joint",
+  "regime": "cross",
+  "subject": 5,
+  "training_subjects": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 100320,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.06199999898672104,
+  "selected": {
+    "epoch": 5
+  },
+  "test": {
+    "top1": 0.03400000184774399,
+    "top5": 0.1469999998807907,
+    "top10": 0.25099998712539673
+  },
+  "shuffled": {
+    "top1": 0.004999999888241291,
+    "top5": 0.04100000113248825,
+    "top10": 0.08900000154972076
+  },
+  "seconds": 242.8084421157837,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
+
+## F-nice-cross-06
+```json
+{
+  "id": "F-nice-cross-06",
+  "model": "nice",
+  "target": "joint",
+  "regime": "cross",
+  "subject": 6,
+  "training_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 100320,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.0689999982714653,
+  "selected": {
+    "epoch": 4
+  },
+  "test": {
+    "top1": 0.03400000184774399,
+    "top5": 0.13300000131130219,
+    "top10": 0.24500000476837158
+  },
+  "shuffled": {
+    "top1": 0.00800000037997961,
+    "top5": 0.04600000008940697,
+    "top10": 0.10899999737739563
+  },
+  "seconds": 243.1339509487152,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```

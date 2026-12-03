@@ -7,6 +7,15 @@ groups = json.loads((P / 'results/research-summary.json').read_text())
 runs = [json.loads(line) for line in (P / 'experiment_results.jsonl').read_text().splitlines()]
 completed = [r for r in runs if 'test' in r]
 assert len({r['id'] for r in completed}) == len(completed), 'Duplicate completed run IDs'
+selected = json.loads((P / 'selected_neural.json').read_text())['model']
+expected = {f'R-{target}-{regime}-{sub:02d}' for target in ['text', 'image', 'joint'] for regime in ['within', 'cross'] for sub in range(1, 11)}
+expected |= {f'N-{model}-s01-aug{aug}' for model in ['mlp', 'eegnet', 'nice', 'transformer'] for aug in [0, 1]}
+expected |= {f'F-{selected}-{regime}-{sub:02d}' for regime in ['within', 'cross'] for sub in range(1, 11)}
+expected |= {f'{prefix}-{sub:02d}' for prefix in ['E-source-ensemble', 'S-seen-photo'] for sub in range(1, 11)}
+expected |= {f'W-{montage}-{regime}-{sub:02d}' for montage in ['lab17', 'cyton8', 'ganglion4'] for regime in ['within', 'cross'] for sub in range(1, 11)}
+expected |= {f'H-full100hz-{regime}-{sub:02d}' for regime in ['within', 'cross'] for sub in range(1, 11)}
+missing = expected - {r['id'] for r in completed}
+assert not missing, f'Unfinished planned experiments: {sorted(missing)}'
 assert all(g['participants'] == 10 for g in groups), 'Incomplete participant comparison'
 best = {}
 for regime in ['within', 'cross']:
