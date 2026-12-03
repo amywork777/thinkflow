@@ -5,6 +5,7 @@ Check: cad model dfm ID --process printing --technology fdm --material petg --bu
 import build123d as bd
 from cad import model
 POCKET=model.param('electrode_pocket',15.6,min=15.2,max=17,unit='mm')
+SEAT=model.param('seat_depth',2.0,min=0.8,max=3,unit='mm')
 
 def finish(s,label):
  s.label=label;s.color='#263c42'
@@ -16,11 +17,11 @@ def rounded_box(x,y,z,r=4):
 @model
 def electrode_pod():
  # Scalp-side entrance; 15 mm purchased snap electrode rests behind a shoulder.
- s=bd.Cylinder(12,7,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
- s-=bd.Cylinder(POCKET/2,5.2,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
+ s=bd.Cylinder(12,SEAT+1.8,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
+ s-=bd.Cylinder(POCKET/2,SEAT,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
  s-=bd.Cylinder(5.5,9,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
  # Flexible split collet; a textile retaining loop carries the load, not scalp pressure.
- s-=bd.Pos(0,10,2.6)*bd.Box(1.2,8,5.2)
+ s-=bd.Pos(0,10,SEAT/2)*bd.Box(1.2,8,SEAT)
  # 8 mm webbing ears; separately sewn loops anchor pods through hat lining.
  for x in [-14,14]:
   ear=bd.Pos(x,0,0)*rounded_box(8,16,2,2)

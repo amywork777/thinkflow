@@ -13,5 +13,5 @@ fi
 case "${1:-help}" in
  demo) shift; exec .venv/bin/python calibrate_stream.py --synthetic --quick "$@" ;;
  calibrate-stream) shift; exec .venv/bin/python calibrate_stream.py "$@" ;;
- *) printf '%s\n' 'Thinkflow — local EEG experiments' './thinkflow demo' './thinkflow calibrate-stream --board-id 0 --serial-port /dev/cu.YOUR_DONGLE' 'Ganglion: --board-id 1 and its required serial dongle. Hardware untested.' ;;
+ *) printf '%s\n' 'Thinkflow — local EEG experiments' './thinkflow demo' './thinkflow calibrate-stream --board cyton --port /dev/cu.YOUR_DONGLE' 'Use --board ganglion for Ganglion and its required dongle. Hardware untested.' ;;
 esac

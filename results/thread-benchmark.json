@@ -1,0 +1,8 @@
+{
+  "seconds_per_batch": {
+    "1": 0.02277906669769436,
+    "2": 0.03314082289580256
+  },
+  "task": "synthetic performance benchmark only; no accuracy measurement",
+  "batch": 256
+}

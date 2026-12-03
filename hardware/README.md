@@ -6,7 +6,7 @@ Studio: open this folder as its own project and run `src/pods.py` or `src/headwe
 
 ## Fit assumptions and limitations
 
-Electrode: purchased 15 mm OpenBCI metal comb snap contact in a 15.6 mm adjustable pocket. The base thickness/snap geometry must be measured on the delivered part; the 5.2 mm seat depth and 11 mm rear connector opening are assumptions. Print one pod and test it before printing a set. Contact retention uses the split pocket plus textile retention, not a rigid screw pressing into the scalp. Add soft washable padding around, never over, the conductive contact. PETG shells are not certified for prolonged skin contact.
+Electrode: purchased 15 mm OpenBCI metal comb snap contact in a 15.6 mm adjustable pocket. The base thickness/snap geometry must be measured on the delivered part; the 2.0 mm seat depth and 11 mm rear connector opening are assumptions. The shell is 3.8 mm tall; a nominal 5 mm comb should extend roughly 3 mm below the 2 mm seat rather than being recessed. Verify the actual base thickness and tip projection. Print one pod and test it before printing a set. Contact retention uses the split pocket plus textile retention, not a rigid screw pressing into the scalp. Add soft washable padding around, never over, the conductive contact. PETG shells are not certified for prolonged skin contact.
 
 Pods are carried by short internal webbing loops sewn into a removable lining; the separate U-clip grips a folded tab. The clip has a 2.8 mm gap; fabric thickness, grip and fatigue are unvalidated. Pod flange slots are 3 × 10 mm. Conceal the wire bundle in a soft internal channel with slack at each pod. Electrode pins face inward; nothing protrudes through the outer fabric.
 
@@ -30,3 +30,5 @@ Consumer dry electrodes, hair, movement and sparse channels are expected to deco
 See `BOM.md` for verified vendor links, prices, incompatible alternatives and budget assumptions.
 
 The illustrated lining opening is approximately 194 × 224 mm (an intentionally generous envelope, not a standard-size fitted cap). Measure the wearer's head and alter the textile pattern before use. The print-volume estimate is about 80 g of solid PETG for an eight-pod set plus tray/lid/cradle/clips, before board, battery and leads; actual sliced mass depends on settings. This is not yet an ultralight fashion product. The stock-board size is the dominant constraint.
+
+The board kit battery may differ from Adafruit 1578; the cradle fits that specified optional cell only. Measure the supplied battery before choosing or modifying the cradle. Use four M2.5 × 6 mm lid screws with appropriately prepared pilot threads; verify engagement on a test print.

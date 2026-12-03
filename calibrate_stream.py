@@ -15,10 +15,10 @@ def feature(raw,rate):
  x=resample(x,100,axis=1);x-=x.mean(axis=1,keepdims=True)
  return x.reshape(len(x),20,5).mean(-1).flatten()
 def main():
- p=argparse.ArgumentParser();p.add_argument('--board-id',type=int,default=0);p.add_argument('--serial-port',default='');p.add_argument('--synthetic',action='store_true');p.add_argument('--quick',action='store_true');p.add_argument('--windows',type=int,default=30);p.add_argument('--output',default='sessions');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--board',choices=['cyton','ganglion']);p.add_argument('--board-id',type=int,default=0,help='advanced BrainFlow override');p.add_argument('--serial-port','--port',dest='serial_port',default='');p.add_argument('--synthetic',action='store_true');p.add_argument('--quick',action='store_true');p.add_argument('--windows',type=int,default=30);p.add_argument('--output',default='sessions');a=p.parse_args()
  if a.quick and not a.synthetic:p.error('--quick is only for synthetic smoke tests')
  if not 1<=a.windows<=600:p.error('--windows must be 1..600')
- board_id=-1 if a.synthetic else a.board_id
+ board_id=-1 if a.synthetic else ({'cyton':0,'ganglion':1}[a.board] if a.board else a.board_id)
  if not a.synthetic and board_id not in [0,1]:p.error('This calibration prototype supports Cyton 0 or Ganglion 1 only')
  labels=['apple','car','dog','chair'];repeats=3 if a.quick else 20;duration=.25 if a.quick else 1.0
  folder=Path(a.output)/time.strftime('%Y%m%d-%H%M%S');folder.mkdir(parents=True,exist_ok=False)

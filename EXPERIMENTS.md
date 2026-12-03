@@ -3531,3 +3531,110 @@ An initial rerun stalled on Hugging Face metadata network retries in the restric
 
 ## Prespecified full-resolution refinement
 H retains 0–790 ms at 100 Hz (17×80 features), instead of 30 ms bins. It reuses each W run's validation-selected CLIP geometry and selects ridge alpha over 10/100/1000/10000/100000 on validation. All ten within/cross-subject folds; no test-based parameter choice. Accumulate sufficient statistics in 256-photo batches to avoid a large pooled tensor in memory. This tests whether aggressive temporal binning limited retrieval.
+
+## F-nice-cross-01
+```json
+{
+  "id": "F-nice-cross-01",
+  "model": "nice",
+  "target": "joint",
+  "regime": "cross",
+  "subject": 1,
+  "training_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 100320,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.054999999701976776,
+  "selected": {
+    "epoch": 3
+  },
+  "test": {
+    "top1": 0.039000000804662704,
+    "top5": 0.15600000321865082,
+    "top10": 0.2669999897480011
+  },
+  "shuffled": {
+    "top1": 0.004999999888241291,
+    "top5": 0.04800000041723251,
+    "top10": 0.10000000149011612
+  },
+  "seconds": 246.50401306152344,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
+
+## Hardware revision — contact projection
+Manual stack-up review found that the original 5.2 mm electrode seat could recess nominal 5 mm comb tips. Revised the default seat to 2.0 mm and shell height to 3.8 mm, retaining a 1.8 mm shoulder. Seat depth is now a Studio parameter. Expected tip projection is about 3 mm, subject to the purchased electrode's base thickness; physical fit remains mandatory. Rebuild/DFM/interference/containment checks follow at the next completed training boundary. No exterior render change is needed because the smaller pods remain concealed.
+
+## F-nice-cross-02
+```json
+{
+  "id": "F-nice-cross-02",
+  "model": "nice",
+  "target": "joint",
+  "regime": "cross",
+  "subject": 2,
+  "training_subjects": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 100320,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.07400000095367432,
+  "selected": {
+    "epoch": 5
+  },
+  "test": {
+    "top1": 0.04699999839067459,
+    "top5": 0.17900000512599945,
+    "top10": 0.31200000643730164
+  },
+  "shuffled": {
+    "top1": 0.017000000923871994,
+    "top5": 0.06199999898672104,
+    "top10": 0.10400000214576721
+  },
+  "seconds": 242.27156591415405,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
+
+## Hardware contact-projection recheck (passed)
+Rebuilt/exported the 3.8 mm pod with 2.0 mm adjustable seat. PETG check: minimum wall 1.8 mm, material volume 1,462.03 mm³, OK. Exact internal interference: 11 parts, no overlapping pair. Reduced cap cavity containment and planted displaced-pod check passed again. Exterior styling renders remain valid because only concealed geometry shrank.
+
+## P002 — CPU thread benchmark (two threads failed to improve speed)
+Synthetic NICE-style training batches, 256 examples, 20 timed batches after warmup: one thread 0.02278 s/batch; two threads 0.03314 s/batch. Kept one thread for all research runs. This is a runtime measurement, not EEG accuracy, and no experiment parameters changed.

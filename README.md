@@ -19,8 +19,8 @@ This one-command path creates a local environment and runs a **synthetic BrainFl
 For a physical board (hardware untested):
 
 ```sh
-./thinkflow calibrate-stream --board-id 0 --serial-port /dev/cu.YOUR_DONGLE
-# Ganglion: board ID 1, with its supported dongle/port.
+./thinkflow calibrate-stream --board cyton --port /dev/cu.YOUR_DONGLE
+# Ganglion: --board ganglion, with its supported dongle/port.
 ```
 
 The personal experiment presents four randomized word cues, trains on early blocks, validates and tests on later blocks, then streams 30 JSON windows. It is a separate small classifier, **not** the laboratory CLIP model. It abstains unless calibration beats 25% chance; exceeding that threshold is a development gate, not statistical validation. Continuous windows are exploratory and not cue-locked. Terminal timing and real hardware have not been validated. Sessions and weights stay in ignored local folders.

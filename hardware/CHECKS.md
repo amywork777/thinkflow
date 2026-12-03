@@ -6,7 +6,7 @@ General PETG FDM rules, 0.4 mm assumed nozzle, 0.2 mm intended layers, 220 × 22
 
 | Part | Bounds mm | Minimum measured wall | Result |
 |---|---|---:|---|
-| Electrode pod | 36 × 23.98 × 7 | 1.8 mm | OK; first-layer hole spread advisory |
+| Electrode pod | 36 × 23.98 × 3.8 | 1.8 mm | OK; first-layer hole spread advisory |
 | Textile clip | 22 × 6 × 8 | 1.6 mm | OK |
 | Electronics base | 90 × 74 × 25 including ears | 2 mm | OK after closing narrow pillar gaps |
 | Electronics lid | 74 × 74 × 2 | 2 mm | OK; first-layer hole spread advisory |
@@ -25,3 +25,5 @@ cad run hardware/src/check_layout.py
 cad model interference <concealed_layout_id>
 cad model dfm <part_id> --process printing --technology fdm --material petg --build-volume 220x220x250
 ```
+
+Revision: the electrode seat was reduced to 2.0 mm and pod height to 3.8 mm to expose nominal comb tips. Re-export, DFM, interference and reduced-cap-cavity checks all passed again. Exact pod material volume is 1,462.03 mm³. This checks the housing, not the purchased electrode geometry.
