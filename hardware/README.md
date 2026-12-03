@@ -1,34 +1,43 @@
-# Thinkflow hidden-lining hardware — fit prototype
+# Thinkflow concealed headwear
 
-The exterior is an ordinary charcoal beanie or sage cap. All pods, leads and LEDs are concealed inside removable lining; no visible circuit, hard frame, cable or technology badge. The exterior CAD is a textile styling envelope, **not a printable hat**, and not proof of a comfortable physical fit.
+Normal fabric outside; removable EEG hardware inside the lining. These are rendered **concept assemblies**, not photographs of a tested wearable. The garment meshes are artist-authored CC BY 4.0 assets: [Baseball Cap by jomalon](https://sketchfab.com/3d-models/baseball-cap-75d11d363e1c4884a714a776049ea4a0) and [Knit Hat – Cap Grey – Beanie by Marc Sawyer](https://sketchfab.com/3d-models/knit-hat-cap-grey-beanie-4493602bc41e482a975482c1830f77fb). [Full license and modification credits](assets/README.md).
 
-Studio: open this folder as its own project and run `src/pods.py` or `src/headwear.py` with text-to-cad. Build123d source is authoritative. No Studio settings or other projects are modified. Printable parts are separate: electrode pod, textile clip, electronics tray, lid and battery cradle. STEP/STL exports are provided under matching folders; rendering is separate and sequential.
+| Normal exterior | Cutaway | Exploded assembly |
+|---|---|---|
+| ![Cap exterior](renders/cap-exterior.png) | ![Cap cutaway with labeled hardware](renders/cap-cutaway.png) | ![Exploded cap assembly](renders/cap-exploded.png) |
+| ![Beanie exterior](renders/beanie-exterior.png) | ![Beanie cutaway with labeled hardware](renders/beanie-cutaway.png) | ![Exploded beanie assembly](renders/beanie-exploded.png) |
 
-## Fit assumptions and limitations
+## What is inside
 
-Electrode: purchased 15 mm OpenBCI metal comb snap contact in a 15.6 mm adjustable pocket. The base thickness/snap geometry must be measured on the delivered part; the 2.0 mm seat depth and 11 mm rear connector opening are assumptions. The shell is 3.8 mm tall; a nominal 5 mm comb should extend roughly 3 mm below the 2 mm seat rather than being recessed. Verify the actual base thickness and tip projection. Print one pod and test it before printing a set. Contact retention uses the split pocket plus textile retention, not a rigid screw pressing into the scalp. Add soft washable padding around, never over, the conductive contact. PETG shells are not certified for prolonged skin contact.
+1. **Eight dry-electrode pods** at nominal Pz, P3/P4, POz, PO7/PO8 and O1/O2 positions. Placement uses MNE's standard coordinate reference, not arbitrary graphic spacing. Actual 10-10 positions must be measured on the wearer. Nominal coordinates do not establish contact pressure or a fit against these garment meshes.
+2. **Reference and bias contacts** illustrated at Fpz and AFz inside the front lining. This is a proposed consumer montage, not the laboratory dataset's reference arrangement; it requires its own calibration and electrical review.
+3. **Flexible insulated leads** routed toward the rear electronics. The curves illustrate routing intent; they are not a manufactured flex PCB, verified cable lengths or a bend-radius/strain-relief design.
+4. **Board and battery** in a removable rear lining pocket above the cap strap, or behind the beanie fold. The board is shown at its approximately 61.2 mm square envelope; chips are representative graphics, not a vendor PCB reproduction. The 36 × 29 × 4.75 mm battery matches the optional BOM cell. Remove electronics before washing and remove the battery assembly for charging.
 
-Pods are carried by short internal webbing loops sewn into a removable lining; the separate U-clip grips a folded tab. The clip has a 2.8 mm gap; fabric thickness, grip and fatigue are unvalidated. Pod flange slots are 3 × 10 mm. Conceal the wire bundle in a soft internal channel with slack at each pod. Electrode pins face inward; nothing protrudes through the outer fabric.
+A stock OpenBCI board **does not fit inside a normal narrow cap strap**. The rear-panel pocket is an explicit compromise. The images preserve an ordinary outer silhouette, but scalp clearance, comfort and a physically concealed stock-board fit remain unresolved. A genuinely thin strap implementation needs a new narrow board; none is claimed here. Transparent/removed fabric and separated components appear only in explanatory views.
 
-The electronics tray is 74 × 74 × 25 mm excluding textile ears. Cyton/Ganglion PCB footprints are about 61.2 mm square. The board rests above the battery on insulating supports and is retained with an insulating strap; vendor mounting holes are not assumed interchangeable. Confirm header, switch, antenna and cable clearances physically. The battery cradle has a 38 × 31 mm internal footprint for the specified 36 × 29 mm cell; retain loosely with a strap, never compress the pouch.
+## Open in Studio / reproduce
 
-A stock board **cannot fit inside a conventional narrow cap back strap**. The cap concept uses a concealed rear-panel pocket above the adjustment strap; the beanie uses a deeper fold/lining pocket. The stock enclosure may feel bulky or change the silhouette. A genuinely slim everyday cap likely requires a custom narrow PCB, which is outside this prototype. The garment envelope is generous and unvalidated on a head; the separate cutaway shows intent, not a verified anthropometric assembly. No physical wear test has been performed.
+Open this folder as a separate Studio project. `src/pods.py` is the authoritative build123d source for the printable parts; STEP/STL exports are in their matching folders. The new composed mesh assemblies in `GLB/cap-*.glb` and `GLB/beanie-*.glb` can be opened directly in Studio. Original downloaded meshes remain in `assets/`.
 
-## Montage
+```sh
+# From the repository root; one render process at a time.
+cad run hardware/render_collection.py cap exterior
+cad run hardware/render_collection.py cap cutaway
+cad run hardware/render_collection.py cap exploded
+cad run hardware/render_collection.py beanie exterior
+cad run hardware/render_collection.py beanie cutaway
+cad run hardware/render_collection.py beanie exploded
+```
 
-`montages.json` lists the laboratory 17-channel set and proposed 8/4-channel subsets. Measure international 10-10 positions on the wearer; do not transfer the illustrative CAD coordinates as an anatomical template. Ear reference/bias contacts and leads also remain inside the lining/ear area where practical, without forcing uncomfortable pressure.
+Add `--draft` for lower-resolution previews. Rendering uses the installed Studio CAD engine, Blender's factory scene and CPU rendering; no personal Studio/Blender settings are loaded or changed. `.blend` working scenes are saved under ignored `hardware/tmp/`; source scripts, GLBs, licensed assets and final PNGs are public.
 
-Consumer dry electrodes, hair, movement and sparse channels are expected to decode worse than the averaged laboratory recordings. The magnitude has not been established on this hardware. Never pad missing channels with zeros and call it the lab decoder. Sparse-channel retraining, stimulus timing, individual calibration and held-out accuracy checks are required.
+## Printable pod assumptions
 
-## Assembly
+The electrode pod is 3.8 mm high with a nominal 15.6 mm pocket and 2 mm seat for a purchased 15 mm comb contact. The real electrode base and snap connector must be measured. Print one pod first; use soft washable padding around the contact and textile retention instead of a rigid scalp clamp. PETG shells are not certified for prolonged skin contact.
 
-1. Print one pod and clip in PETG, 0.2 mm layers, 0.4 mm nozzle; check fit and smooth edges. Print the tray open side up, lid flat, clip on its modeled side. Use the manufacturing-check report and slicer inspection before printing.
-2. Fit purchased contacts, attach snap leads, and route them inside the removable lining. Secure loose cable loops; keep all hardware off bare scalp except the intended contacts and soft pads.
-3. Install the battery cradle and board with insulating retention. Close with M2.5 screws sized to avoid penetrating the floor. No charging while worn. Remove all electronics before washing.
-4. Mark measured electrode positions and run the setup/calibration flow. This is a non-medical research prototype, not a certified wearable.
+The electronics tray is 74 × 74 × 25 mm, excluding its textile ears. Supports and insulating retention need a physical component-clearance check; vendor mounting holes are not assumed interchangeable. The battery cradle fits the specified optional 36 × 29 mm cell, not necessarily the kit's supplied battery. Do not compress a pouch cell. Use four M2.5 × 6 mm lid screws after verifying engagement on a test print.
 
-See `BOM.md` for verified vendor links, prices, incompatible alternatives and budget assumptions.
+Five original printable parts passed general PETG geometry checks. The previous analytic-envelope containment check applies **only to the legacy CAD reference**, not the newly downloaded garments. No mesh render proves scalp clearance, wiring safety or wearable comfort. See [checks](CHECKS.md) and [priced BOM](BOM.md).
 
-The illustrated lining opening is approximately 194 × 224 mm (an intentionally generous envelope, not a standard-size fitted cap). Measure the wearer's head and alter the textile pattern before use. The print-volume estimate is about 80 g of solid PETG for an eight-pod set plus tray/lid/cradle/clips, before board, battery and leads; actual sliced mass depends on settings. This is not yet an ultralight fashion product. The stock-board size is the dominant constraint.
-
-The board kit battery may differ from Adafruit 1578; the cradle fits that specified optional cell only. Measure the supplied battery before choosing or modifying the cradle. Use four M2.5 × 6 mm lid screws with appropriately prepared pilot threads; verify engagement on a test print.
+Consumer dry electrodes, hair, motion and fewer channels are expected to degrade decoding relative to averaged lab data. No consumer-headset accuracy or imagined-intent accuracy has been established on this assembly.

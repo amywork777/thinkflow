@@ -2,7 +2,7 @@
 
 Public source: https://github.com/amywork777/thinkflow
 
-Completed **188 numerical experiments** across ten participants. The best observed mean test results are below; selecting the headline family after comparing test results is exploratory, not a new unbiased confirmation. Hyperparameters within each run were selected on validation.
+Completed **188 visual-concept experiments** across ten participants. The best observed mean test results are below; selecting the headline family after comparing test results is exploratory, not a new unbiased confirmation. Hyperparameters within each run were selected on validation.
 
 | Evaluation | Model | Top 1 | Top 5 | Top 10 |
 |---|---|---:|---:|---:|
@@ -18,4 +18,4 @@ The offline demo is `demo.html`. Studio-openable hardware, STEP/STL exports, con
 
 The synthetic one-command calibration/stream path was exercised; physical BrainFlow and LSL paths remain untested. A local Qwen verbalizer was exercised, with unvalidated prose separate from a constrained description. No model can establish free thoughts, intent or emotions from these results.
 
-Evaluation limits: re-split public dev data, prior baseline exploration, unaudited upstream whitening, one training seed, representative rather than exact stimulus photos, and overlapping cross-subject training sets. Neural architecture selection used subject 1 validation data. Sparse-channel tests reuse lab EEG and do not measure consumer dry electrodes. All code/CAD is MIT; dataset attribution remains CC BY. No EEG samples or model binaries were published.
+Evaluation limits: re-split public dev data, prior baseline exploration, unaudited upstream whitening, one training seed, representative rather than exact stimulus photos, and overlapping cross-subject training sets. Neural architecture selection used subject 1 validation data. Sparse-channel tests reuse lab EEG and do not measure consumer dry electrodes. Original code/CAD is MIT; artist garment meshes and visual dataset attribution remain CC BY. No EEG samples or model binaries were published.

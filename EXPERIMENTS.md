@@ -8148,3 +8148,11 @@ Cached local Qwen2.5-0.5B-Instruct, offline, one CPU thread. Input candidates: c
 ## V001 — final software and artifact checks
 
 Eight unit tests passed. Neural, full-resolution ridge and eight-channel ridge inference matched saved held-out predictions (cosine tolerance 1e-5). The one-command synthetic demo captured/calibrated/streamed three windows, all explicitly synthetic and abstaining. HTML contains eighteen cohort rows, ten columns and two verified embedded PNGs. Browser automation was unavailable, so no browser screenshot or interactive-browser verification is claimed. Physical headset and wear tests remain unperformed. See results/verification.json.
+
+## I000 — synthetic personal-intent plumbing
+
+Eight synthetic classes, 15 balanced chronological blocks, 72/24/24 train/validation/test trials. Class-dependent channel sine waves: 100% test accuracy versus 12.5% chance. Independent shuffled-label control: 25% on 24 test trials, not evidence of human EEG decoding. Both outputs are forcibly non-actionable; JSON abstains. Seven personal-mode tests passed, including sensitive-record exclusion, refusal to save inside Git and human confirmation. `results/intent-synthetic.json` retains both runs and validation searches. No personal history enters this experiment or its public artifacts.
+
+## Hardware visualization revision — artist meshes
+
+Replaced generated garment drafts with attributed CC BY 4.0 artist meshes. Discarded a draft with a visible lining edge and a draft exploded view with a battery below the ground plane; corrected lining placement and separation before final rendering. Studio's Blender process crashed under sandbox restrictions; the same isolated factory-scene render worked with authorized local execution. Renders use CPU and run strictly one at a time. These are illustrative mesh assemblies; prior analytic garment containment checks do not validate their physical fit.

@@ -1,0 +1,24 @@
+[
+  {
+    "file": "cap.glb",
+    "author": "jomalon (https://sketchfab.com/estebancandiani)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/baseball-cap-75d11d363e1c4884a714a776049ea4a0",
+    "title": "Baseball Cap",
+    "download_mirror": "https://huggingface.co/datasets/allenai/objaverse",
+    "original_sha256": "3a89e98f6a26a9306c4a4d9b339a6bd4b1fb161cda230dcd22a1d73189105f37",
+    "derived_sha256": "5d622f2d7aa543ad741a93b871a0c73414735bb4871f2b24e03e4657c09ee99e",
+    "changes": "Garment-only export; removed avatar geometry from beanie. Scene uniformly scales, recolors and cuts/explodes copies. No geometric garment fabrication claim."
+  },
+  {
+    "file": "beanie.glb",
+    "author": "Marc Sawyer (https://sketchfab.com/whitewashstudio)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/knit-hat-cap-grey-beanie-4493602bc41e482a975482c1830f77fb",
+    "title": "Knit Hat - Cap Grey - Beanie",
+    "download_mirror": "https://huggingface.co/datasets/allenai/objaverse",
+    "original_sha256": "095d6f6056b2d97a676db36ea63c5bae177dc67188ee08f7a8399389a7368c52",
+    "derived_sha256": "c8f7121770c7021b369c0435ea55eca4c6b5879e13eec564b802147b10d05bde",
+    "changes": "Garment-only export; removed avatar geometry from beanie. Scene uniformly scales, recolors and cuts/explodes copies. No geometric garment fabrication claim."
+  }
+]

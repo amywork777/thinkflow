@@ -1,5 +1,7 @@
 # Geometry and manufacturing checks
 
+**Scope:** the checks below cover original printable parts and the legacy analytic garment envelope. They do not certify the newly downloaded artist-mesh assemblies. New montage placement uses a uniformly scaled standard electrode reference; no scalp scan, garment fit, cable clearance or contact-pressure validation is claimed.
+
 Built in the installed Studio/text-to-cad engine, cad 0.11.19, without updating/restarting the existing server or changing settings. Source uses the supported build123d model contract. All five printable parts built as one valid solid each and exported to STEP and STL.
 
 General PETG FDM rules, 0.4 mm assumed nozzle, 0.2 mm intended layers, 220 × 220 × 250 mm build volume:

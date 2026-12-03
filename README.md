@@ -4,7 +4,7 @@ Visual-concept retrieval from EEG, plus a concealed-lining beanie/cap hardware p
 
 **This is not mind reading.** The measured task is retrieving concepts from stimulus-locked laboratory recordings of people viewing images. Consumer dry-electrode decoding, free thoughts, intent and emotions are not demonstrated.
 
-![Ordinary beanie exterior concept](hardware/renders/beanie.png)
+![Ordinary cap exterior using a licensed artist mesh](hardware/renders/cap-exterior.png)
 
 ## Try it
 
@@ -23,16 +23,49 @@ For a physical board (hardware untested):
 # Ganglion: --board ganglion, with its supported dongle/port.
 ```
 
-The personal experiment presents four randomized word cues, trains on early blocks, validates and tests on later blocks, then streams 30 JSON windows. It is a separate small classifier, **not** the laboratory CLIP model. It abstains unless calibration beats 25% chance; exceeding that threshold is a development gate, not statistical validation. Continuous windows are exploratory and not cue-locked. Terminal timing and real hardware have not been validated. Sessions and weights stay in ignored local folders.
+The legacy four-cue acquisition demo presents four randomized word cues, trains on early blocks, validates and tests on later blocks, then streams 30 JSON windows. It is a separate small classifier, **not** the laboratory CLIP model. It abstains unless calibration beats 25% chance; exceeding that threshold is a development gate, not statistical validation. Continuous windows are exploratory and not cue-locked. Terminal timing and real hardware have not been validated. Sessions and weights stay in ignored local folders.
 
-## What the research pipeline does
+## How it works
 
-1. Memory-maps public THINGS-EEG2 derivative recordings for all ten participants.
-2. Aligns EEG to frozen OpenAI CLIP ViT-B/32 image, text or combined embeddings using ridge or contrastive neural encoders.
-3. Retrieves candidate concepts and emits provenance-tagged JSON. Similarities are not calibrated probabilities. Categories are metadata of retrieved concepts; unsupported attributes remain null.
-4. Optionally verbalizes the JSON using a local Qwen language model. Unvalidated generated prose is kept separate from a constrained fallback; the LLM adds no neural evidence.
+The cap or beanie is ordinary fabric outside. Inside a removable lining are dry-electrode pods, flexible leads, reference/bias contacts and a rear electronics pocket. The eight posterior channels are Pz, P3/P4, POz, PO7/PO8 and O1/O2. The renders use a nominal standard montage; placement and contact pressure must be fitted to each wearer.
 
-The encoder comparisons include an MLP, compact EEGNet-style and NICE-style temporal/spatial convolutions, and a temporal transformer. These are original compact implementations, **not exact ATM/NICE reproductions or pretrained EEG models**. Augmentation uses channel dropout and Gaussian noise. The eight subject-1 model/augmentation comparisons are preserved separately in `results/architecture-search.json`; the selected architecture is then evaluated across all participants. The study also includes source-subject ensembles, CLIP target centering/whitening, sparse-channel ablations, and a full-100-Hz temporal-resolution refinement using memory-bounded sufficient statistics.
+| Inside the cap | Inside the beanie |
+|---|---|
+| ![Cap cutaway with labeled pods, wiring, board and battery](hardware/renders/cap-cutaway.png) | ![Beanie cutaway with labeled internal hardware](hardware/renders/beanie-cutaway.png) |
+
+The stock board is shown at its full approximately 61 mm square size. It needs a rear lining pocket **above the cap strap** or behind the beanie fold; it does not fit inside a conventional narrow strap. The shell hides the intended hardware layout, but the renders do not prove scalp clearance or comfortable fit. [Exterior and exploded views, Studio files and assembly notes](hardware/README.md).
+
+```mermaid
+flowchart LR
+    A[Dry scalp electrodes] --> B[OpenBCI amplifier and ADC]
+    B --> C[BrainFlow or LSL capture and timing]
+    C --> D[Signal quality and preprocessing]
+    D --> E[EEG encoder or personal classifier]
+    E --> F[Ranked concepts or closed-set intents]
+    F --> G[Structured JSON with provenance and abstention]
+    G --> H[Optional LLM description or confirmed client suggestion]
+```
+
+For the **laboratory visual benchmark**, preprocessed, stimulus-locked THINGS-EEG2 recordings are aligned to frozen CLIP ViT-B/32 image/text embeddings. A compact EEG encoder retrieves candidate concepts; JSON reports cosine similarities and metadata-derived categories. The local Qwen step verbalizes those candidates and adds no EEG evidence. Similarities are not calibrated probabilities, and category metadata is not an independently decoded attribute.
+
+For **consumer recordings**, acquisition, timing and signal quality come first. Raw headset samples cannot be substituted for the lab's preprocessed four-repeat averages. The personal mode below trains a separate classifier on that user's own prompted EEG, with training-only normalization and held-out blocks. It does not apply the laboratory accuracy numbers to a beanie.
+
+The encoder investigation includes MLP, compact EEGNet-style and NICE-style convolutions, a temporal transformer, augmentation, source-subject ensembles, CLIP target whitening, sparse-channel ablations and full-resolution ridge. These are compact original implementations, not exact ATM/NICE reproductions. All comparisons remain in [EXPERIMENTS.md](EXPERIMENTS.md).
+
+## Experimental personal intent mode
+
+Like lipflow's personal training loop, this mode starts with a small vocabulary of useful requests, collects prompted recordings, fits a per-user model and checks held-out performance. **Imagined speech/intent EEG decoding is much harder than visual-concept retrieval.** This is a closed-set experiment, not demonstrated thought-to-text.
+
+```sh
+./thinkflow intents-extract                 # read-only local history → ~/.thinkflow/
+./thinkflow intent-demo                     # synthetic plumbing test; always abstains
+./thinkflow intent-calibrate --board cyton --port /dev/cu.YOUR_DONGLE
+./thinkflow intent-stream --board cyton --port /dev/cu.YOUR_DONGLE --model ~/.thinkflow/sessions/YOUR_SESSION
+```
+
+Local sources can suggest broad categories such as fixing a bug, explaining, summarizing or shortening text. The extractor keeps only category counts and synthetic-worded prompts under `~/.thinkflow/`; it never uploads history or writes personal output into Git. The public repository contains **only extraction/calibration code and synthetic examples**, never a user's derived vocabulary or private source text. Dedicated credential, financial and health stores are excluded; sensitive records in mixed histories are filtered heuristically before matching. Inaccessible sources are skipped without changing permissions.
+
+Calibration removes the class-specific prompt before the recorded imagination interval, then trains a small bandpower classifier with chronological training/validation/test blocks and a rest class. Intent JSON can become a **confirmed suggestion** for an LLM client. It always carries a confirmation requirement; a decoded yes/no is not action authorization. Physical headset operation and spontaneous intent decoding remain unvalidated. [Protocol, privacy details, JSON adapter and public imagined-speech benchmark](personal/README.md).
 
 ## Results and evaluation
 
@@ -105,11 +138,11 @@ Tests: `.venv/bin/python -m unittest -v` after preparing local baseline artifact
 
 ## Hidden hardware, ordinary exterior
 
-[Hardware project](hardware/README.md) · [priced BOM](hardware/BOM.md) · [checks](hardware/CHECKS.md) · [STEP](hardware/STEP) · [STL](hardware/STL) · [cap render](hardware/renders/cap.png)
+[Hardware project](hardware/README.md) · [priced BOM](hardware/BOM.md) · [checks](hardware/CHECKS.md) · [STEP](hardware/STEP) · [STL](hardware/STL) · [cap render](hardware/renders/cap-exterior.png)
 
-The Studio-openable build123d project contains slim electrode pods, textile clips, electronics tray/lid and a battery cradle. All are concealed within removable lining; no visible wires, LEDs or exposed technology. Exterior garments are styling references, not printable hats. Five printable parts passed general PETG checks; eleven internal parts have no modeled collisions and fit inside the reference lining cavity.
+The Studio-openable project contains the printable build123d pods plus composed GLB garment assemblies and reproducible render scripts. Exterior, cutaway and exploded views are provided for both hats. The original five printable parts passed general PETG geometry checks; the old analytic-envelope containment result does not validate the new artist meshes or physical head fit. Studio settings and existing projects remain unchanged.
 
-The stock 61 mm-square OpenBCI board **cannot fit inside a conventional narrow cap strap**. This prototype uses a rear-panel pocket above the strap or a deep beanie fold, with a generous garment envelope. Comfortable everyday fit, real component clearance and electrode pressure still require physical testing. A truly slim cap likely needs a custom narrow PCB. No Studio settings or existing projects were changed.
+**Garment credits:** [Baseball Cap by jomalon](https://sketchfab.com/3d-models/baseball-cap-75d11d363e1c4884a714a776049ea4a0) and [Knit Hat – Cap Grey – Beanie by Marc Sawyer](https://sketchfab.com/3d-models/knit-hat-cap-grey-beanie-4493602bc41e482a975482c1830f77fb), both **CC BY 4.0**. Public files were obtained from the Objaverse mirror; original embedded attribution and hashes are preserved. We removed the beanie's unrelated avatar, uniformly scaled/recolored the garments, and made cutaway/exploded copies. [Full asset licenses and modifications](hardware/assets/README.md). These assets retain CC BY; they are not relicensed as MIT.
 
 ## Sources and licenses
 
