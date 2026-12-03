@@ -9,3 +9,5 @@ research_runs/
 .cache/
 
 *.log
+
+sessions/
