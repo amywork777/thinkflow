@@ -71,6 +71,8 @@ sh download.sh research
 .venv/bin/python summarize.py
 .venv/bin/python archive_validation.py
 .venv/bin/python finalize_report.py
+.venv/bin/python replay_best.py
+.venv/bin/python describe.py results/research-example.json --output results/description.json
 .venv/bin/python make_report.py
 ```
 
