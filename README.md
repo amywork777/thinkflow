@@ -49,6 +49,7 @@ Important limits:
 - Upstream preprocessing/whitening provenance has not been independently audited against raw recordings. Train-only transforms here do not certify the upstream pipeline.
 - Four-repeat photo averages differ from the secondary 40-presentation concept averages. The latter uses experimental label grouping and is never a live-decoding claim.
 - Cyton8/Ganglion4 ablations use subsets of laboratory electrodes. **They are not measured wearable accuracy.** Dry contacts, hair, movement and fewer channels are expected to hurt performance; the size of that gap is unknown here.
+- The neural architecture/augmentation choice was explored on subject 1 validation concepts before applying it across folds. Cross-subject weights and checkpoint selection exclude the target, but the subject-1 neural fold is not fully untouched at the architecture-design level. Ridge comparisons do not share this architecture-selection caveat.
 - Participant-bootstrap intervals describe this ten-person sample. Cross-subject training sets overlap, so those intervals are descriptive, not a population guarantee.
 
 The original lexical baseline remains reproducible in `brain.py`: subject 1, 200 seen concepts, top-1/5/10 of 5.25% / 12.75% / 22%, versus 0.5% / 2.5% / 5% chance. Its task differs from the zero-shot study; do not compare the percentages directly.
@@ -69,6 +70,8 @@ sh download.sh research
 .venv/bin/python highres_ridge.py
 .venv/bin/python summarize.py
 .venv/bin/python archive_validation.py
+.venv/bin/python finalize_report.py
+.venv/bin/python make_report.py
 ```
 
 The two verified archives total about 2.9 GB, with additional space for extracted EEG, cached CLIP/LLM weights and checkpoints. Images are representative CC0 concept targets. `research_runs/`, `data/`, `.cache/`, `.venv/` and `sessions/` are excluded from Git. Existing run IDs are protected against overwrite; `run_suite.py --resume` skips completed IDs after an interruption. Use a fresh checkout/data directory or new IDs for deliberate reruns. The numerical validation histories are publishable; raw EEG and model binaries remain local.

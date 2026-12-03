@@ -3638,3 +3638,52 @@ Rebuilt/exported the 3.8 mm pod with 2.0 mm adjustable seat. PETG check: minimum
 
 ## P002 — CPU thread benchmark (two threads failed to improve speed)
 Synthetic NICE-style training batches, 256 examples, 20 timed batches after warmup: one thread 0.02278 s/batch; two threads 0.03314 s/batch. Kept one thread for all research runs. This is a runtime measurement, not EEG accuracy, and no experiment parameters changed.
+
+## F-nice-cross-03
+```json
+{
+  "id": "F-nice-cross-03",
+  "model": "nice",
+  "target": "joint",
+  "regime": "cross",
+  "subject": 3,
+  "training_subjects": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 100320,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.05999999865889549,
+  "selected": {
+    "epoch": 4
+  },
+  "test": {
+    "top1": 0.03400000184774399,
+    "top5": 0.14800000190734863,
+    "top10": 0.2540000081062317
+  },
+  "shuffled": {
+    "top1": 0.017999999225139618,
+    "top5": 0.06499999761581421,
+    "top10": 0.11400000005960464
+  },
+  "seconds": 240.86659908294678,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
