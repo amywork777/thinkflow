@@ -4,6 +4,12 @@ from pathlib import Path
 P=Path(__file__).parent
 
 def run(*args):
+ if '--resume' in sys.argv:
+  run_id=str(args[args.index('--id')+1])
+  log=P/'experiment_results.jsonl'
+  completed=[json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
+  if any(r.get('id')==run_id and 'test' in r for r in completed):
+   print('Resume: keeping completed',run_id,flush=True);return
  subprocess.run([sys.executable,str(P/'research.py'),*map(str,args)],check=True,cwd=P)
 if __name__=='__main__':
  for target in ['text','image','joint']:
