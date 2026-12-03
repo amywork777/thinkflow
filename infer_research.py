@@ -8,7 +8,9 @@ if __name__=='__main__':
  m=torch.load(a.model,weights_only=True);clip=np.load(P/'data/clip.npz');names=clip['concepts'].tolist();spec=json.loads((P/'protocol.json').read_text());candidates=[names.index(n) for n in spec['test_concepts']]
  raw=np.load(a.epoch)
  if raw.shape!=(17,100) or not np.isfinite(raw).all():raise ValueError('Expected one finite 17x100 preprocessed epoch')
- f=feat(raw)
+ if m.get('feature_kind')=='full100hz':
+  raw=raw.astype('float32');raw-=raw[:,:20].mean(-1,keepdims=True);f=raw[:,20:100][None]
+ else:f=feat(raw)
  if 'channels' in m:f=f[:,m['channels'],:]
  x=(torch.tensor(f.reshape(1,-1))-m['mean'])/m['std']
  if 'w' in m:z=x@m['w']

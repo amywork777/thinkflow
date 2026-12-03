@@ -3444,3 +3444,90 @@ First Qwen draft preserved all three names but said the images "contain" them, o
 
 ## T003 — Qwen revised uncertainty prompt (passed this single example)
 An initial rerun stalled on Hugging Face metadata network retries in the restricted shell; stopped only that process and retried with `HF_HUB_OFFLINE=1` using cached weights. Final draft: "Possible visual candidates include a towel, a salad, and an eggplant. However, the EEG is uncertain." All candidates and uncertainty were retained. This one-example check is not a factuality benchmark; the output is still labeled an unvalidated LLM draft and the deterministic fallback stays available. Training resumed after rendering and language inference finished.
+
+## F-nice-within-09
+```json
+{
+  "id": "F-nice-within-09",
+  "model": "nice",
+  "target": "joint",
+  "regime": "within",
+  "subject": 9,
+  "training_subjects": [
+    9
+  ],
+  "validation_subject": 9,
+  "seed": 42,
+  "augment": true,
+  "training_n": 12540,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.07500000298023224,
+  "selected": {
+    "epoch": 5
+  },
+  "test": {
+    "top1": 0.06499999761581421,
+    "top5": 0.25,
+    "top10": 0.3709999918937683
+  },
+  "shuffled": {
+    "top1": 0.006000000052154064,
+    "top5": 0.039000000804662704,
+    "top10": 0.0949999988079071
+  },
+  "seconds": 30.08214807510376,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
+
+## F-nice-within-10
+```json
+{
+  "id": "F-nice-within-10",
+  "model": "nice",
+  "target": "joint",
+  "regime": "within",
+  "subject": 10,
+  "training_subjects": [
+    10
+  ],
+  "validation_subject": 10,
+  "seed": 42,
+  "augment": true,
+  "training_n": 12540,
+  "test_n": 1000,
+  "candidates": 100,
+  "chance": {
+    "top1": 0.01,
+    "top5": 0.05,
+    "top10": 0.1
+  },
+  "validation_top1": 0.1120000034570694,
+  "selected": {
+    "epoch": 20
+  },
+  "test": {
+    "top1": 0.10100000351667404,
+    "top5": 0.34700000286102295,
+    "top10": 0.5109999775886536
+  },
+  "shuffled": {
+    "top1": 0.012000000104308128,
+    "top5": 0.05000000074505806,
+    "top10": 0.10000000149011612
+  },
+  "seconds": 32.920166969299316,
+  "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+  "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+}
+```
+
+## Prespecified full-resolution refinement
+H retains 0–790 ms at 100 Hz (17×80 features), instead of 30 ms bins. It reuses each W run's validation-selected CLIP geometry and selects ridge alpha over 10/100/1000/10000/100000 on validation. All ten within/cross-subject folds; no test-based parameter choice. Accumulate sufficient statistics in 256-photo batches to avoid a large pooled tensor in memory. This tests whether aggressive temporal binning limited retrieval.

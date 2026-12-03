@@ -32,7 +32,7 @@ The personal experiment presents four randomized word cues, trains on early bloc
 3. Retrieves candidate concepts and emits provenance-tagged JSON. Similarities are not calibrated probabilities. Categories are metadata of retrieved concepts; unsupported attributes remain null.
 4. Optionally verbalizes the JSON using a local Qwen language model. Unvalidated generated prose is kept separate from a constrained fallback; the LLM adds no neural evidence.
 
-The encoder comparisons include an MLP, compact EEGNet-style and NICE-style temporal/spatial convolutions, and a temporal transformer. These are original compact implementations, **not exact ATM/NICE reproductions or pretrained EEG models**. Augmentation uses channel dropout and Gaussian noise. The study also includes source-subject ensembles, CLIP target centering/whitening, and sparse-channel ablations.
+The encoder comparisons include an MLP, compact EEGNet-style and NICE-style temporal/spatial convolutions, and a temporal transformer. These are original compact implementations, **not exact ATM/NICE reproductions or pretrained EEG models**. Augmentation uses channel dropout and Gaussian noise. The study also includes source-subject ensembles, CLIP target centering/whitening, sparse-channel ablations, and a full-100-Hz temporal-resolution refinement using memory-bounded sufficient statistics.
 
 ## Results and evaluation
 
@@ -66,6 +66,7 @@ sh download.sh research
 .venv/bin/python run_suite.py
 .venv/bin/python ensemble.py
 .venv/bin/python refine_ridge.py
+.venv/bin/python highres_ridge.py
 .venv/bin/python summarize.py
 .venv/bin/python archive_validation.py
 ```
