@@ -1,0 +1,39 @@
+{
+  "schema_version": "thinkflow.intent-vocab.v1",
+  "origin": "synthetic example",
+  "privacy": "Prompts are fixed synthetic templates, never copied history text.",
+  "intents": [
+    {
+      "id": "fix_bug",
+      "prompt": "Fix the bug."
+    },
+    {
+      "id": "build_feature",
+      "prompt": "Build this feature."
+    },
+    {
+      "id": "explain",
+      "prompt": "Explain how this works."
+    },
+    {
+      "id": "summarize",
+      "prompt": "Summarize this."
+    },
+    {
+      "id": "shorten",
+      "prompt": "Make this shorter."
+    },
+    {
+      "id": "confirm_yes",
+      "prompt": "Yes."
+    },
+    {
+      "id": "decline_no",
+      "prompt": "No."
+    },
+    {
+      "id": "rest",
+      "prompt": "Rest without rehearsing a command."
+    }
+  ]
+}

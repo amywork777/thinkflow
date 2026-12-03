@@ -1,0 +1,255 @@
+{
+  "synthetic_only": true,
+  "positive_control": {
+    "task": "prompted closed-set imagined intent; pilot only",
+    "synthetic": true,
+    "classes": 8,
+    "chance": 0.125,
+    "train_n": 72,
+    "validation_n": 24,
+    "test_n": 24,
+    "split": "chronological complete blocks; no window or trial overlap",
+    "validation_balanced_accuracy": 1.0,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "binomial_p_vs_chance": 2.117582368135751e-22,
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "selected_C": 0.01,
+    "score_threshold": 0.55,
+    "threshold_calibration": "validation correct-example 10th percentile, minimum .55; scores not calibrated probabilities",
+    "enabled": false,
+    "search": [
+      {
+        "C": 0.01,
+        "validation_balanced_accuracy": 1.0
+      },
+      {
+        "C": 0.1,
+        "validation_balanced_accuracy": 1.0
+      },
+      {
+        "C": 1.0,
+        "validation_balanced_accuracy": 1.0
+      },
+      {
+        "C": 10.0,
+        "validation_balanced_accuracy": 1.0
+      }
+    ],
+    "limits": "Statistical pilot gate is not validation of spontaneous intent, unseen tasks, session transfer or hardware. Synthetic data can never enable commands."
+  },
+  "shuffled_label_control": {
+    "task": "prompted closed-set imagined intent; pilot only",
+    "synthetic": true,
+    "classes": 8,
+    "chance": 0.125,
+    "train_n": 72,
+    "validation_n": 24,
+    "test_n": 24,
+    "split": "chronological complete blocks; no window or trial overlap",
+    "validation_balanced_accuracy": 0.16666666666666666,
+    "test_balanced_accuracy": 0.25,
+    "test_accuracy": 0.25,
+    "binomial_p_vs_chance": 0.0702945473588953,
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ],
+    "selected_C": 10.0,
+    "score_threshold": 0.55,
+    "threshold_calibration": "validation correct-example 10th percentile, minimum .55; scores not calibrated probabilities",
+    "enabled": false,
+    "search": [
+      {
+        "C": 0.01,
+        "validation_balanced_accuracy": 0.125
+      },
+      {
+        "C": 0.1,
+        "validation_balanced_accuracy": 0.125
+      },
+      {
+        "C": 1.0,
+        "validation_balanced_accuracy": 0.125
+      },
+      {
+        "C": 10.0,
+        "validation_balanced_accuracy": 0.16666666666666666
+      }
+    ],
+    "limits": "Statistical pilot gate is not validation of spontaneous intent, unseen tasks, session transfer or hardware. Synthetic data can never enable commands."
+  },
+  "example_output": {
+    "schema_version": "thinkflow.intent.v1",
+    "task": "experimental_closed_set_intent",
+    "intent_id": null,
+    "instruction": null,
+    "abstained": true,
+    "requires_human_confirmation": true,
+    "synthetic": true,
+    "score_is_probability": false,
+    "not_mind_reading": true,
+    "top_score": 0.21446145438662712,
+    "reason": "synthetic plumbing test; never actionable"
+  },
+  "warning": "Artificial class-dependent sine waves prove software plumbing, not EEG intent decoding."
+}

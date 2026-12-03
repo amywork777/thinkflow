@@ -1,0 +1,2 @@
+# Optional public dataset reader; personal calibration uses requirements-live.txt.
+mne==1.10.2

@@ -13,3 +13,8 @@ research_runs/
 sessions/
 
 .pause-research
+
+# Personal inputs and derived vocabularies must live outside this public repository.
+.thinkflow/
+*personal_vocab*.json
+*category_summary*.json
