@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "input_concepts": [
+    "towel",
+    "salad",
+    "eggplant"
+  ],
+  "unvalidated_llm_draft": "The images contain \"towel,\" \"salad,\" and \"eggplant.\"",
+  "mentions_all_candidates": true,
+  "description": "The EEG retrieval suggests towel, salad, eggplant as uncertain visual candidates. This does not establish what the person was thinking.",
+  "description_source": "constrained template; model draft retained separately because factual faithfulness is not guaranteed",
+  "used_ground_truth": false
+}

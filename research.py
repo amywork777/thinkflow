@@ -39,6 +39,8 @@ def run(args):
  # Cross-subject selection uses a source validation participant, never target EEG.
  valsub=sources[-1] if args.regime=='cross' else args.subject
  fit_sources=sources[:-1] if args.regime=='cross' else sources
+ if args.regime=='cross':
+  assert args.subject not in fit_sources and valsub!=args.subject and valsub not in fit_sources
  blocks=[];ys=[]
  for sub in fit_sources:
   d=np.load(P/f'data/features-{sub:02d}.npz');blocks.append(d['train'].reshape(-1,340));ys.append(d['train_y'])

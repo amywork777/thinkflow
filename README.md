@@ -54,7 +54,7 @@ Install `requirements-research.lock` in an isolated Python 3.11 environment. Dow
 
 Neural models are compact original implementations inspired by temporal/spatial NICE and EEGNet designs, plus a temporal transformer. They are not exact reproductions or pretrained ATM/NICE weights. References: https://github.com/eeyhsong/NICE-EEG (MIT), https://github.com/dongyangli-del/EEG_Image_decode, https://github.com/braindecode/braindecode. No upstream model code is copied. CLIP: https://github.com/mlfoundations/open_clip; OpenAI CLIP weights use their upstream terms. CC0 photo attribution: Stoinski, Perkuhn & Hebart, THINGSplus, https://doi.org/10.3758/s13428-023-02110-8 (see data/SOURCE.md).
 
-Optional local language step: `python describe.py results/example.json`. Uses google/flan-t5-small (Apache 2.0) locally. It excludes evaluation ground truth and retains the unvalidated LLM draft separately from a constrained description. Generated prose adds no neural evidence.
+Optional local language step: `python describe.py results/example.json`. Uses Qwen/Qwen2.5-0.5B-Instruct (Apache 2.0) locally; `--model flan` selects the tested FLAN alternative. It excludes evaluation ground truth and retains the unvalidated LLM draft separately from a constrained description. Generated prose adds no neural evidence.
 
 ## One-command personal prototype
 

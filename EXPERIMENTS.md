@@ -3435,3 +3435,12 @@ After pinning setuptools <81, `./thinkflow demo --windows 3` completed on BrainF
 
 ## D001 — recorded CLIP replay (passed)
 Replayed subject 1's first test-eligible dev trial (index 0, chosen by order, not correctness) through R-joint-within-01. Produced 100-candidate JSON with uncalibrated cosine scores. Ground truth is excluded from the LLM input. Category remains metadata-derived and unsupported fields remain null.
+
+## T001 — FLAN-T5-small local description (ran; quality failed)
+Model downloaded and ran locally on three retrieved candidates (towel, salad, eggplant), with no ground truth. Draft: "a salad, salad, eggplant, and a salad." It omitted towel and repeated salad. Saved as results/description-flan.json. The user-facing constrained fallback preserves all candidates and uncertainty; no claim of faithful LLM generation. Test a small instruction-tuned Qwen model next, retaining unvalidated draft provenance.
+
+## T002 — Qwen2.5-0.5B-Instruct local description (ran; uncertainty failed)
+First Qwen draft preserved all three names but said the images "contain" them, overstating uncertain retrieval. Saved separately as results/description-qwen-first.json. Tightened the prompt to require an explicit uncertainty phrase; the constrained fallback remains the default regardless of generated fluency. Both language models run locally and see no evaluation ground truth.
+
+## T003 — Qwen revised uncertainty prompt (passed this single example)
+An initial rerun stalled on Hugging Face metadata network retries in the restricted shell; stopped only that process and retried with `HF_HUB_OFFLINE=1` using cached weights. Final draft: "Possible visual candidates include a towel, a salad, and an eggplant. However, the EEG is uncertain." All candidates and uncertainty were retained. This one-example check is not a factuality benchmark; the output is still labeled an unvalidated LLM draft and the deterministic fallback stays available. Training resumed after rendering and language inference finished.
