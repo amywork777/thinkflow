@@ -5,7 +5,6 @@ Check: cad model dfm ID --process printing --technology fdm --material petg --bu
 import build123d as bd
 from cad import model
 POCKET=model.param('electrode_pocket',15.6,min=15.2,max=17,unit='mm')
-WALL=model.param('wall',2.0,min=1.6,max=3,unit='mm')
 
 def finish(s,label):
  s.label=label;s.color='#263c42'

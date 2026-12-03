@@ -3426,3 +3426,12 @@ W searches CLIP target centering/whitening (powers 0, 0.25, 0.5; eigenvalue floo
 
 ## Hardware build / verification
 Training was paused between complete runs to keep CAD/rendering sequential. Initial hidden layout failed with eight overlapping part pairs; corrected rear enclosure placement and textile tab orientation. Initial base DFM warned about 0.4056 mm gaps near pillars; enlarged pillars closed them. Five printable parts then passed general PETG checks; exact internal interference check passed with 11 parts. Reduced cap lining containment passed, including a displaced-part negative check. Physical wear/print/electrode fit remains untested. No existing Studio project or settings changed.
+
+## L001 — one-command synthetic smoke test (failed, dependency)
+BrainFlow 5.24.0 on Python 3.11 fell back to pkg_resources while locating its native library; setuptools 84 no longer provides that module. No hardware was connected and no predictions were produced. Pin setuptools <81 for the live environment and include that dependency in bootstrap validation; rerun follows.
+
+## L002 — synthetic calibration/stream smoke test (passed)
+After pinning setuptools <81, `./thinkflow demo --windows 3` completed on BrainFlow's synthetic board at 250 Hz. It collected randomized cues, fitted the separate personal classifier, reported the tiny synthetic holdout, and streamed three JSON windows. All windows correctly abstained from human-concept output. Synthetic accuracy is not an EEG research metric. Eight baseline/research/live feature tests passed. No physical device was connected.
+
+## D001 — recorded CLIP replay (passed)
+Replayed subject 1's first test-eligible dev trial (index 0, chosen by order, not correctness) through R-joint-within-01. Produced 100-candidate JSON with uncalibrated cosine scores. Ground truth is excluded from the LLM input. Category remains metadata-derived and unsupported fields remain null.

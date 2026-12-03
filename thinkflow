@@ -6,7 +6,7 @@ if [ ! -x .venv/bin/python ]; then
  if command -v uv >/dev/null 2>&1; then UV_CACHE_DIR=.cache/uv uv venv --python 3.11 .venv
  else python3 -m venv .venv; fi
 fi
-if ! .venv/bin/python -c 'import numpy,scipy,sklearn,brainflow' >/dev/null 2>&1; then
+if ! .venv/bin/python -c 'import numpy,scipy,sklearn,brainflow,pkg_resources' >/dev/null 2>&1; then
  if command -v uv >/dev/null 2>&1; then UV_CACHE_DIR=.cache/uv uv pip install --python .venv/bin/python -r requirements-live.txt
  else .venv/bin/python -m pip install -r requirements-live.txt; fi
 fi

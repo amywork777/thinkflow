@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "task": "stimulus_locked_visual_concept_retrieval",
+  "not_mind_reading": true,
+  "calibrated": false,
+  "concepts": [
+    {
+      "concept": "towel",
+      "cosine_similarity": 0.2367151975631714
+    },
+    {
+      "concept": "salad",
+      "cosine_similarity": 0.23285681009292603
+    },
+    {
+      "concept": "eggplant",
+      "cosine_similarity": 0.22982317209243774
+    },
+    {
+      "concept": "cushion",
+      "cosine_similarity": 0.2274165004491806
+    },
+    {
+      "concept": "plum",
+      "cosine_similarity": 0.22164998948574066
+    }
+  ],
+  "attributes": {
+    "category": {
+      "value": null,
+      "source": "metadata_of_top_retrieved_concept",
+      "independently_decoded": false
+    },
+    "color": null,
+    "intent": null,
+    "emotion": null
+  },
+  "limitations": [
+    "Four-repeat averaged laboratory EEG; no consumer-headset validation",
+    "Similarity is not probability"
+  ],
+  "candidate_count": 100,
+  "model_path": "research_runs/R-joint-within-01/model.pt",
+  "embedding": "frozen CLIP ViT-B/32 joint"
+}

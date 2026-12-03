@@ -28,3 +28,5 @@ Consumer dry electrodes, hair, movement and sparse channels are expected to deco
 4. Mark measured electrode positions and run the setup/calibration flow. This is a non-medical research prototype, not a certified wearable.
 
 See `BOM.md` for verified vendor links, prices, incompatible alternatives and budget assumptions.
+
+The illustrated lining opening is approximately 194 × 224 mm (an intentionally generous envelope, not a standard-size fitted cap). Measure the wearer's head and alter the textile pattern before use. The print-volume estimate is about 80 g of solid PETG for an eight-pod set plus tray/lid/cradle/clips, before board, battery and leads; actual sliced mass depends on settings. This is not yet an ultralight fashion product. The stock-board size is the dominant constraint.
