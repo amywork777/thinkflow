@@ -1,0 +1,8 @@
+{
+  "lab17": ["Pz","P3","P7","O1","Oz","O2","P4","P8","P1","P5","PO7","PO3","POz","PO4","PO8","P6","P2"],
+  "cyton8": ["Pz","P3","P4","POz","PO7","PO8","O1","O2"],
+  "ganglion4": ["Pz","POz","O1","O2"],
+  "reference_and_bias": "separate purchased ear contacts; wire according to board documentation",
+  "placement": "10-10 measurement on individual wearer; CAD positions are illustrative, not fitting coordinates",
+  "compatibility": "sparse layouts require retraining and participant calibration; no zero-filling into lab17 model"
+}
