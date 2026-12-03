@@ -1,0 +1,1 @@
+[{"alpha": 10.0, "validation_top1": 0.05299999937415123}, {"alpha": 100.0, "validation_top1": 0.05400000140070915}, {"alpha": 1000.0, "validation_top1": 0.052000001072883606}, {"alpha": 10000.0, "validation_top1": 0.0560000017285347}, {"alpha": 100000.0, "validation_top1": 0.052000001072883606}]

@@ -5,24 +5,24 @@
   "calibrated": false,
   "concepts": [
     {
-      "concept": "towel",
-      "cosine_similarity": 0.2367151975631714
-    },
-    {
-      "concept": "salad",
-      "cosine_similarity": 0.23285681009292603
-    },
-    {
-      "concept": "eggplant",
-      "cosine_similarity": 0.22982317209243774
-    },
-    {
       "concept": "cushion",
-      "cosine_similarity": 0.2274165004491806
+      "cosine_similarity": 0.1622464954853058
     },
     {
-      "concept": "plum",
-      "cosine_similarity": 0.22164998948574066
+      "concept": "leek",
+      "cosine_similarity": 0.1536107361316681
+    },
+    {
+      "concept": "insole",
+      "cosine_similarity": 0.15211157500743866
+    },
+    {
+      "concept": "cabinet",
+      "cosine_similarity": 0.14857059717178345
+    },
+    {
+      "concept": "towel",
+      "cosine_similarity": 0.14280922710895538
     }
   ],
   "attributes": {
@@ -40,6 +40,6 @@
     "Similarity is not probability"
   ],
   "candidate_count": 100,
-  "model_path": "research_runs/R-joint-within-01/model.pt",
+  "model_path": "research_runs/F-nice-within-01/model.pt",
   "embedding": "frozen CLIP ViT-B/32 joint"
 }

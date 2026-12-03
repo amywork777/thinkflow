@@ -1,9 +1,21 @@
-# Thinkflow investigation — in progress
+# Thinkflow investigation
 
-Public repository: https://github.com/amywork777/thinkflow
+Public source: https://github.com/amywork777/thinkflow
 
-All ten participants have completed fixed-target CLIP ridge comparisons and within-subject neural evaluation. Cross-subject neural training is running sequentially. Fixed joint-CLIP ridge averages 7.52% top-1 within subject and 3.71% across subjects versus 1% chance over 100 held-out concepts. These are four-repeat laboratory averages, not single-trial or consumer results. Further geometry, montage, ensemble and temporal-resolution comparisons are queued.
+Completed **188 numerical experiments** across ten participants. The best observed mean test results are below; selecting the headline family after comparing test results is exploratory, not a new unbiased confirmation. Hyperparameters within each run were selected on validation.
 
-Studio-openable hardware, STEP/STL exports, ordinary-exterior beanie/cap renders and a priced BOM are in hardware/. Five printable parts passed general PETG checks; eleven internal parts have no modeled collisions and fit the reference lining cavity. Physical head fit and consumer decoding remain untested. Stock boards require a generous concealed rear pocket.
+| Evaluation | Model | Top 1 | Top 5 | Top 10 |
+|---|---|---:|---:|---:|
+| Within subject | NICE-style, augmented (lab17) | 8.24% | 28.40% | 43.04% |
+| Across subjects | NICE-style, augmented (lab17) | 4.47% | 16.88% | 28.52% |
+| Chance, 100 candidates | Random ranking | 1% | 5% | 10% |
 
-The one-command synthetic calibration/stream flow and local Qwen description step have been exercised. Model drafts remain separate from the constrained description. EEG and model binaries are not published. EXPERIMENTS.md contains completed runs and failures; README.md states the internal-evaluation and upstream preprocessing limitations. Final aggregate metrics and the offline report will replace this interim summary after the sequential queue finishes.
+These are **four-repeat laboratory photo averages**, with 100 held-out candidate concepts and 1,000 examples per participant. They are not single-trial wearable results. Full comparisons and participant-bootstrap intervals: [research-summary.json](results/research-summary.json). Every completed run and recorded failure: [EXPERIMENTS.md](EXPERIMENTS.md).
+
+Top-1 descriptive participant-bootstrap 95% intervals: within 7.24%–9.21%; cross 3.78%–5.31%. These do not correct for exploratory model-family comparison.
+
+The offline demo is `demo.html`. Studio-openable hardware, STEP/STL exports, concealed beanie/cap renders and the priced BOM are in `hardware/`. Five printable parts pass general PETG geometry checks; no physical fit, electrical or wearable-accuracy validation has been performed. Stock boards need a generous concealed rear pocket, not a narrow cap strap.
+
+The synthetic one-command calibration/stream path was exercised; physical BrainFlow and LSL paths remain untested. A local Qwen verbalizer was exercised, with unvalidated prose separate from a constrained description. No model can establish free thoughts, intent or emotions from these results.
+
+Evaluation limits: re-split public dev data, prior baseline exploration, unaudited upstream whitening, one training seed, representative rather than exact stimulus photos, and overlapping cross-subject training sets. Neural architecture selection used subject 1 validation data. Sparse-channel tests reuse lab EEG and do not measure consumer dry electrodes. All code/CAD is MIT; dataset attribution remains CC BY. No EEG samples or model binaries were published.

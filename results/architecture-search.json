@@ -1,0 +1,306 @@
+[
+  {
+    "id": "N-mlp-s01-aug0",
+    "model": "mlp",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": false,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.07900000363588333,
+    "selected": {
+      "epoch": 17
+    },
+    "test": {
+      "top1": 0.08699999749660492,
+      "top5": 0.2840000092983246,
+      "top10": 0.41499999165534973
+    },
+    "shuffled": {
+      "top1": 0.014999999664723873,
+      "top5": 0.050999999046325684,
+      "top10": 0.10400000214576721
+    },
+    "seconds": 3.6136181354522705,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-mlp-s01-aug1",
+    "model": "mlp",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": true,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.07800000160932541,
+    "selected": {
+      "epoch": 6
+    },
+    "test": {
+      "top1": 0.07599999755620956,
+      "top5": 0.2770000100135803,
+      "top10": 0.41999998688697815
+    },
+    "shuffled": {
+      "top1": 0.012000000104308128,
+      "top5": 0.041999999433755875,
+      "top10": 0.09300000220537186
+    },
+    "seconds": 4.482345104217529,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-eegnet-s01-aug0",
+    "model": "eegnet",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": false,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.07699999958276749,
+    "selected": {
+      "epoch": 12
+    },
+    "test": {
+      "top1": 0.06199999898672104,
+      "top5": 0.23899999260902405,
+      "top10": 0.38100001215934753
+    },
+    "shuffled": {
+      "top1": 0.010999999940395355,
+      "top5": 0.052000001072883606,
+      "top10": 0.10300000011920929
+    },
+    "seconds": 11.078832149505615,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-eegnet-s01-aug1",
+    "model": "eegnet",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": true,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.06599999964237213,
+    "selected": {
+      "epoch": 11
+    },
+    "test": {
+      "top1": 0.061000000685453415,
+      "top5": 0.23199999332427979,
+      "top10": 0.37400001287460327
+    },
+    "shuffled": {
+      "top1": 0.013000000268220901,
+      "top5": 0.05400000140070915,
+      "top10": 0.10199999809265137
+    },
+    "seconds": 13.011673927307129,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-nice-s01-aug0",
+    "model": "nice",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": false,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.08100000023841858,
+    "selected": {
+      "epoch": 4
+    },
+    "test": {
+      "top1": 0.06800000369548798,
+      "top5": 0.23800000548362732,
+      "top10": 0.38999998569488525
+    },
+    "shuffled": {
+      "top1": 0.017999999225139618,
+      "top5": 0.05299999937415123,
+      "top10": 0.10700000077486038
+    },
+    "seconds": 29.509944915771484,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-nice-s01-aug1",
+    "model": "nice",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": true,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.08299999684095383,
+    "selected": {
+      "epoch": 7
+    },
+    "test": {
+      "top1": 0.07199999690055847,
+      "top5": 0.2529999911785126,
+      "top10": 0.4000000059604645
+    },
+    "shuffled": {
+      "top1": 0.014000000432133675,
+      "top5": 0.05999999865889549,
+      "top10": 0.10199999809265137
+    },
+    "seconds": 32.327651023864746,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-transformer-s01-aug0",
+    "model": "transformer",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": false,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.07900000363588333,
+    "selected": {
+      "epoch": 5
+    },
+    "test": {
+      "top1": 0.07199999690055847,
+      "top5": 0.27000001072883606,
+      "top10": 0.41999998688697815
+    },
+    "shuffled": {
+      "top1": 0.012000000104308128,
+      "top5": 0.054999999701976776,
+      "top10": 0.1120000034570694
+    },
+    "seconds": 29.046770811080933,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  },
+  {
+    "id": "N-transformer-s01-aug1",
+    "model": "transformer",
+    "target": "joint",
+    "regime": "within",
+    "subject": 1,
+    "training_subjects": [
+      1
+    ],
+    "validation_subject": 1,
+    "seed": 42,
+    "augment": true,
+    "training_n": 12540,
+    "test_n": 1000,
+    "candidates": 100,
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "validation_top1": 0.07900000363588333,
+    "selected": {
+      "epoch": 5
+    },
+    "test": {
+      "top1": 0.07000000029802322,
+      "top5": 0.2639999985694885,
+      "top10": 0.4169999957084656
+    },
+    "shuffled": {
+      "top1": 0.013000000268220901,
+      "top5": 0.05400000140070915,
+      "top10": 0.10700000077486038
+    },
+    "seconds": 31.893537044525146,
+    "input": "four-repeat averaged, 17 posterior channels, 30ms temporal bins",
+    "protocol": "concept zero-shot; fixed 100 validation/100 test concepts; source-only selection for cross-subject"
+  }
+]

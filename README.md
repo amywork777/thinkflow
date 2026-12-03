@@ -37,7 +37,17 @@ The encoder comparisons include an MLP, compact EEGNet-style and NICE-style temp
 ## Results and evaluation
 
 <!-- RESULTS_START -->
-The expanded sequential investigation is in progress. The completed fixed-target ridge comparison averages **7.52% top-1 within subject** and **3.71% across subjects**, versus **1% chance** over 100 unseen concepts. See [EXPERIMENTS.md](EXPERIMENTS.md) and [experiment_results.jsonl](experiment_results.jsonl) for every completed run; these are interim results.
+Completed **188 numerical experiments** across ten participants. The best observed mean test results are below; selecting the headline family after comparing test results is exploratory, not a new unbiased confirmation. Hyperparameters within each run were selected on validation.
+
+| Evaluation | Model | Top 1 | Top 5 | Top 10 |
+|---|---|---:|---:|---:|
+| Within subject | NICE-style, augmented (lab17) | 8.24% | 28.40% | 43.04% |
+| Across subjects | NICE-style, augmented (lab17) | 4.47% | 16.88% | 28.52% |
+| Chance, 100 candidates | Random ranking | 1% | 5% | 10% |
+
+These are **four-repeat laboratory photo averages**, with 100 held-out candidate concepts and 1,000 examples per participant. They are not single-trial wearable results. Full comparisons and participant-bootstrap intervals: [research-summary.json](results/research-summary.json). Every completed run and recorded failure: [EXPERIMENTS.md](EXPERIMENTS.md).
+
+Top-1 descriptive participant-bootstrap 95% intervals: within 7.24%–9.21%; cross 3.78%–5.31%. These do not correct for exploratory model-family comparison.
 <!-- RESULTS_END -->
 
 The frozen [protocol](protocol.json) uses 1,254 training concepts, 100 validation concepts and 100 test concepts. Each test participant contributes 1,000 photo examples, each already averaged over four presentations. Train/test concepts are disjoint. Cross-subject fitting excludes the target person; another source person supplies validation. Additional EEG normalization is fit on training data only.
@@ -87,9 +97,11 @@ Optional local language step:
 # After the model is cached, HF_HUB_OFFLINE=1 avoids network metadata checks.
 ```
 
+The final replay uses the first eligible test trial and a validation-selected model; `results/replay-selection.json` records its evaluation-only ground truth. One correct example is not an accuracy estimate.
+
 Default: Qwen2.5-0.5B-Instruct; `--model flan` selects FLAN-T5-small. The log preserves an omitted-candidate FLAN failure, an overconfident Qwen draft, and the revised cautious draft. The single-example check is not a factuality benchmark. Evaluation ground truth is excluded from the language-model input.
 
-Tests: `.venv/bin/python -m unittest -v` after preparing local baseline artifacts (`python brain.py train`) and research dependencies. The checked local run passed eight tests covering split separation, replay, encoder shapes/gradients, metric correctness and invalid-signal rejection.
+Tests: `.venv/bin/python -m unittest -v` after preparing local baseline artifacts (`python brain.py train`) and research dependencies. The final local run passed eight tests covering split separation, replay, encoder shapes/gradients, metric correctness and invalid-signal rejection. Three inference paths matched their saved held-out predictions; the synthetic demo completed and abstained on all three streamed windows. See `results/verification.json`.
 
 ## Hidden hardware, ordinary exterior
 

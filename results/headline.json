@@ -1,0 +1,94 @@
+{
+  "selection": "best observed mean test top1, exploratory family comparison",
+  "completed_experiments": 188,
+  "best": {
+    "within": {
+      "model": "nice",
+      "regime": "within",
+      "target": "joint",
+      "montage": "lab17",
+      "participants": 10,
+      "candidates": 100,
+      "mean": {
+        "top1": 0.08239999935030937,
+        "top5": 0.2839999973773956,
+        "top10": 0.4303999990224838
+      },
+      "participant_bootstrap_95ci": {
+        "top1": [
+          0.0723999984562397,
+          0.09209999963641166
+        ],
+        "top5": [
+          0.26229999363422396,
+          0.306499996855855
+        ],
+        "top10": [
+          0.40050000235438343,
+          0.4593024934828281
+        ]
+      },
+      "chance": {
+        "top1": 0.01,
+        "top5": 0.05,
+        "top10": 0.1
+      },
+      "runs": [
+        "F-nice-within-01",
+        "F-nice-within-02",
+        "F-nice-within-03",
+        "F-nice-within-04",
+        "F-nice-within-05",
+        "F-nice-within-06",
+        "F-nice-within-07",
+        "F-nice-within-08",
+        "F-nice-within-09",
+        "F-nice-within-10"
+      ]
+    },
+    "cross": {
+      "model": "nice",
+      "regime": "cross",
+      "target": "joint",
+      "montage": "lab17",
+      "participants": 10,
+      "candidates": 100,
+      "mean": {
+        "top1": 0.04470000043511391,
+        "top5": 0.16880000084638597,
+        "top10": 0.2851999968290329
+      },
+      "participant_bootstrap_95ci": {
+        "top1": [
+          0.03780000098049641,
+          0.05309999994933605
+        ],
+        "top5": [
+          0.150900000333786,
+          0.19100250259041782
+        ],
+        "top10": [
+          0.2638999968767166,
+          0.31009999811649325
+        ]
+      },
+      "chance": {
+        "top1": 0.01,
+        "top5": 0.05,
+        "top10": 0.1
+      },
+      "runs": [
+        "F-nice-cross-01",
+        "F-nice-cross-02",
+        "F-nice-cross-03",
+        "F-nice-cross-04",
+        "F-nice-cross-05",
+        "F-nice-cross-06",
+        "F-nice-cross-07",
+        "F-nice-cross-08",
+        "F-nice-cross-09",
+        "F-nice-cross-10"
+      ]
+    }
+  }
+}

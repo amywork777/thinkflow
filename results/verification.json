@@ -1,0 +1,26 @@
+{
+  "numerical_experiments": 188,
+  "unittest": {
+    "passed": 8,
+    "command": ".venv/bin/python -m unittest -v"
+  },
+  "replay_equivalence": [
+    "F-nice-within-01",
+    "H-full100hz-within-01",
+    "W-cyton8-within-01"
+  ],
+  "replay_tolerance": 1e-05,
+  "synthetic_demo": {
+    "command": "./thinkflow demo --windows 3",
+    "windows": 3,
+    "all_abstained": true
+  },
+  "offline_html": {
+    "cohort_rows": 18,
+    "columns": 10,
+    "embedded_pngs_verified": 2,
+    "browser_tested": false
+  },
+  "physical_headset_tested": false,
+  "physical_hardware_fit_tested": false
+}

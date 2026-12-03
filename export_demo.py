@@ -10,8 +10,9 @@ a = p.parse_args()
 root = Path(__file__).resolve().parent
 out = a.destination.expanduser().resolve()
 out.mkdir(parents=True, exist_ok=True)
-files = ['demo.html', 'SUMMARY.md', 'EXPERIMENTS.md', 'ATTRIBUTION.md', 'LICENSE', 'protocol.json',
-         'results/research-summary.json', 'results/headline.json', 'results/architecture-search.json',
+files = ['demo.html', 'SUMMARY.md', 'EXPERIMENTS.md', 'experiment_results.jsonl', 'research_notes.md',
+         'ATTRIBUTION.md', 'LICENSE', 'data/SOURCE.md', 'protocol.json', 'selected_neural.json', 'results/clip-provenance.json',
+         'results/research-summary.json', 'results/verification.json', 'results/headline.json', 'results/architecture-search.json',
          'results/research-example.json', 'results/replay-selection.json', 'results/description.json']
 files += subprocess.check_output(['git', 'ls-files', 'hardware'], cwd=root, text=True).splitlines()
 for name in files:

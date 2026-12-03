@@ -25,8 +25,10 @@ for regime in ['within', 'cross']:
 lines = [f'Completed **{len(completed)} numerical experiments** across ten participants. The best observed mean test results are below; selecting the headline family after comparing test results is exploratory, not a new unbiased confirmation. Hyperparameters within each run were selected on validation.', '', '| Evaluation | Model | Top 1 | Top 5 | Top 10 |', '|---|---|---:|---:|---:|']
 for regime, g in best.items():
     label = 'Within subject' if regime == 'within' else 'Across subjects'
-    lines.append(f"| {label} | {g['model']} ({g['montage']}) | " + ' | '.join(f"{g['mean'][k]:.2%}" for k in ['top1', 'top5', 'top10']) + ' |')
+    model_label = 'NICE-style, augmented' if g['model'] == 'nice' else g['model']
+    lines.append(f"| {label} | {model_label} ({g['montage']}) | " + ' | '.join(f"{g['mean'][k]:.2%}" for k in ['top1', 'top5', 'top10']) + ' |')
 lines += ['| Chance, 100 candidates | Random ranking | 1% | 5% | 10% |', '', 'These are **four-repeat laboratory photo averages**, with 100 held-out candidate concepts and 1,000 examples per participant. They are not single-trial wearable results. Full comparisons and participant-bootstrap intervals: [research-summary.json](results/research-summary.json). Every completed run and recorded failure: [EXPERIMENTS.md](EXPERIMENTS.md).']
+lines += ['', 'Top-1 descriptive participant-bootstrap 95% intervals: ' + '; '.join(regime + ' ' + '–'.join(f'{v:.2%}' for v in g['participant_bootstrap_95ci']['top1']) for regime, g in best.items()) + '. These do not correct for exploratory model-family comparison.']
 block = '\n'.join(lines)
 readme = P / 'README.md'
 text = readme.read_text()

@@ -8140,3 +8140,11 @@ Synthetic NICE-style training batches, 256 examples, 20 timed batches after warm
   "memory": "streamed 256-photo sufficient-statistic batches"
 }
 ```
+
+## T004 — final validation-selected replay verbalizer
+
+Cached local Qwen2.5-0.5B-Instruct, offline, one CPU thread. Input candidates: cushion, leek, insole. Draft: “Possible visual candidates include cushions, leeks, and insoles. But the EEG is uncertain.” All candidate strings are represented; factual faithfulness remains unvalidated. The constrained template stays the default description. Ground truth was not supplied. This is a single-example language check, not improved EEG accuracy.
+
+## V001 — final software and artifact checks
+
+Eight unit tests passed. Neural, full-resolution ridge and eight-channel ridge inference matched saved held-out predictions (cosine tolerance 1e-5). The one-command synthetic demo captured/calibrated/streamed three windows, all explicitly synthetic and abstaining. HTML contains eighteen cohort rows, ten columns and two verified embedded PNGs. Browser automation was unavailable, so no browser screenshot or interactive-browser verification is claimed. Physical headset and wear tests remain unperformed. See results/verification.json.

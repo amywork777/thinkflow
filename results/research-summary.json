@@ -1,0 +1,794 @@
+[
+  {
+    "model": "ridge",
+    "regime": "within",
+    "target": "text",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.06500000096857547,
+      "top5": 0.2304000049829483,
+      "top10": 0.36249999701976776
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.05780000016093254,
+        0.0731000017374754
+      ],
+      "top5": [
+        0.2129000037908554,
+        0.24850000739097594
+      ],
+      "top10": [
+        0.34119749419391154,
+        0.3842999994754791
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "R-text-within-01",
+      "R-text-within-02",
+      "R-text-within-03",
+      "R-text-within-04",
+      "R-text-within-05",
+      "R-text-within-06",
+      "R-text-within-07",
+      "R-text-within-08",
+      "R-text-within-09",
+      "R-text-within-10"
+    ]
+  },
+  {
+    "model": "ridge",
+    "regime": "cross",
+    "target": "text",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.03190000019967556,
+      "top5": 0.12879999950528145,
+      "top10": 0.2278999999165535
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.028600000217556952,
+        0.03530000038910657
+      ],
+      "top5": [
+        0.12029999867081642,
+        0.14049999864771964
+      ],
+      "top10": [
+        0.212697500474751,
+        0.24649999443441628
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "R-text-cross-01",
+      "R-text-cross-02",
+      "R-text-cross-03",
+      "R-text-cross-04",
+      "R-text-cross-05",
+      "R-text-cross-06",
+      "R-text-cross-07",
+      "R-text-cross-08",
+      "R-text-cross-09",
+      "R-text-cross-10"
+    ]
+  },
+  {
+    "model": "ridge",
+    "regime": "within",
+    "target": "image",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.05900000035762787,
+      "top5": 0.21020000129938127,
+      "top10": 0.3340000003576279
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.05050000100396574,
+        0.06840250002220269
+      ],
+      "top5": [
+        0.19649999886751174,
+        0.22610000371932984
+      ],
+      "top10": [
+        0.3171000032871962,
+        0.35239999890327456
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "R-image-within-01",
+      "R-image-within-02",
+      "R-image-within-03",
+      "R-image-within-04",
+      "R-image-within-05",
+      "R-image-within-06",
+      "R-image-within-07",
+      "R-image-within-08",
+      "R-image-within-09",
+      "R-image-within-10"
+    ]
+  },
+  {
+    "model": "ridge",
+    "regime": "cross",
+    "target": "image",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.034699999168515204,
+      "top5": 0.12750000059604644,
+      "top10": 0.22040000110864638
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.02999999951571226,
+        0.039699998870491984
+      ],
+      "top5": [
+        0.11790000198408962,
+        0.13750250067561862
+      ],
+      "top10": [
+        0.20689749918878078,
+        0.23430000104010107
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "R-image-cross-01",
+      "R-image-cross-02",
+      "R-image-cross-03",
+      "R-image-cross-04",
+      "R-image-cross-05",
+      "R-image-cross-06",
+      "R-image-cross-07",
+      "R-image-cross-08",
+      "R-image-cross-09",
+      "R-image-cross-10"
+    ]
+  },
+  {
+    "model": "ridge",
+    "regime": "within",
+    "target": "joint",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.07520000077784061,
+      "top5": 0.26009999960660934,
+      "top10": 0.40129999816417694
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.06710000074468553,
+        0.08430000022053719
+      ],
+      "top5": [
+        0.24640000011771918,
+        0.2756999969482422
+      ],
+      "top10": [
+        0.3774999975413084,
+        0.42700250089168545
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "R-joint-within-01",
+      "R-joint-within-02",
+      "R-joint-within-03",
+      "R-joint-within-04",
+      "R-joint-within-05",
+      "R-joint-within-06",
+      "R-joint-within-07",
+      "R-joint-within-08",
+      "R-joint-within-09",
+      "R-joint-within-10"
+    ]
+  },
+  {
+    "model": "ridge",
+    "regime": "cross",
+    "target": "joint",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.0371000001206994,
+      "top5": 0.14330000057816505,
+      "top10": 0.2434000000357628
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.03240000027697533,
+        0.041902500335127074
+      ],
+      "top5": [
+        0.13010000064969063,
+        0.15830000042915343
+      ],
+      "top10": [
+        0.2238999992236495,
+        0.26540000144392256
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "R-joint-cross-01",
+      "R-joint-cross-02",
+      "R-joint-cross-03",
+      "R-joint-cross-04",
+      "R-joint-cross-05",
+      "R-joint-cross-06",
+      "R-joint-cross-07",
+      "R-joint-cross-08",
+      "R-joint-cross-09",
+      "R-joint-cross-10"
+    ]
+  },
+  {
+    "model": "nice",
+    "regime": "within",
+    "target": "joint",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.08239999935030937,
+      "top5": 0.2839999973773956,
+      "top10": 0.4303999990224838
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.0723999984562397,
+        0.09209999963641166
+      ],
+      "top5": [
+        0.26229999363422396,
+        0.306499996855855
+      ],
+      "top10": [
+        0.40050000235438343,
+        0.4593024934828281
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "F-nice-within-01",
+      "F-nice-within-02",
+      "F-nice-within-03",
+      "F-nice-within-04",
+      "F-nice-within-05",
+      "F-nice-within-06",
+      "F-nice-within-07",
+      "F-nice-within-08",
+      "F-nice-within-09",
+      "F-nice-within-10"
+    ]
+  },
+  {
+    "model": "nice",
+    "regime": "cross",
+    "target": "joint",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.04470000043511391,
+      "top5": 0.16880000084638597,
+      "top10": 0.2851999968290329
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.03780000098049641,
+        0.05309999994933605
+      ],
+      "top5": [
+        0.150900000333786,
+        0.19100250259041782
+      ],
+      "top10": [
+        0.2638999968767166,
+        0.31009999811649325
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "F-nice-cross-01",
+      "F-nice-cross-02",
+      "F-nice-cross-03",
+      "F-nice-cross-04",
+      "F-nice-cross-05",
+      "F-nice-cross-06",
+      "F-nice-cross-07",
+      "F-nice-cross-08",
+      "F-nice-cross-09",
+      "F-nice-cross-10"
+    ]
+  },
+  {
+    "model": "9-source ridge ensemble",
+    "regime": "cross",
+    "target": "selected",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.029899999871850012,
+      "top5": 0.12560000121593476,
+      "top10": 0.2184000000357628
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.02369999997317791,
+        0.03669999949634075
+      ],
+      "top5": [
+        0.10470000131055714,
+        0.14690250262618063
+      ],
+      "top10": [
+        0.1882975031062961,
+        0.2499999985098839
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "E-source-ensemble-01",
+      "E-source-ensemble-02",
+      "E-source-ensemble-03",
+      "E-source-ensemble-04",
+      "E-source-ensemble-05",
+      "E-source-ensemble-06",
+      "E-source-ensemble-07",
+      "E-source-ensemble-08",
+      "E-source-ensemble-09",
+      "E-source-ensemble-10"
+    ]
+  },
+  {
+    "model": "ridge joint CLIP",
+    "regime": "within seen concepts, disjoint photos",
+    "target": "selected",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 1254,
+    "mean": {
+      "top1": 0.01355661884881556,
+      "top5": 0.052711323648691175,
+      "top10": 0.08891547024250031
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.011084529476938769,
+        0.01586921848473139
+      ],
+      "top5": [
+        0.04633173830807209,
+        0.059090908616781235
+      ],
+      "top10": [
+        0.07934609277173878,
+        0.09848484771326184
+      ]
+    },
+    "chance": {
+      "top1": 0.0007974481658692185,
+      "top5": 0.003987240829346092,
+      "top10": 0.007974481658692184
+    },
+    "runs": [
+      "S-seen-photo-01",
+      "S-seen-photo-02",
+      "S-seen-photo-03",
+      "S-seen-photo-04",
+      "S-seen-photo-05",
+      "S-seen-photo-06",
+      "S-seen-photo-07",
+      "S-seen-photo-08",
+      "S-seen-photo-09",
+      "S-seen-photo-10"
+    ]
+  },
+  {
+    "model": "ridge centered/whitened CLIP",
+    "regime": "within",
+    "target": "selected",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.0771000001579523,
+      "top5": 0.2660999998450279,
+      "top10": 0.41290000081062317
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.0697000004351139,
+        0.08609999867156147
+      ],
+      "top5": [
+        0.2478999987244606,
+        0.2873025010153651
+      ],
+      "top10": [
+        0.38710000216960905,
+        0.44030000276863573
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "W-lab17-within-01",
+      "W-lab17-within-02",
+      "W-lab17-within-03",
+      "W-lab17-within-04",
+      "W-lab17-within-05",
+      "W-lab17-within-06",
+      "W-lab17-within-07",
+      "W-lab17-within-08",
+      "W-lab17-within-09",
+      "W-lab17-within-10"
+    ]
+  },
+  {
+    "model": "ridge centered/whitened CLIP",
+    "regime": "cross",
+    "target": "selected",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.039299999736249445,
+      "top5": 0.15029999986290932,
+      "top10": 0.2559000015258789
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.03339999970048666,
+        0.04529999978840351
+      ],
+      "top5": [
+        0.1332000009715557,
+        0.1677999988384545
+      ],
+      "top10": [
+        0.23270000215619804,
+        0.2803000018373132
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "W-lab17-cross-01",
+      "W-lab17-cross-02",
+      "W-lab17-cross-03",
+      "W-lab17-cross-04",
+      "W-lab17-cross-05",
+      "W-lab17-cross-06",
+      "W-lab17-cross-07",
+      "W-lab17-cross-08",
+      "W-lab17-cross-09",
+      "W-lab17-cross-10"
+    ]
+  },
+  {
+    "model": "ridge centered/whitened CLIP",
+    "regime": "within",
+    "target": "selected",
+    "montage": "cyton8",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.05899999961256981,
+      "top5": 0.21900000125169755,
+      "top10": 0.35029999911785126
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.05210000015795231,
+        0.0660999994724989
+      ],
+      "top5": [
+        0.19769999831914903,
+        0.23930000517517327
+      ],
+      "top10": [
+        0.32069749876856807,
+        0.37860000431537627
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "W-cyton8-within-01",
+      "W-cyton8-within-02",
+      "W-cyton8-within-03",
+      "W-cyton8-within-04",
+      "W-cyton8-within-05",
+      "W-cyton8-within-06",
+      "W-cyton8-within-07",
+      "W-cyton8-within-08",
+      "W-cyton8-within-09",
+      "W-cyton8-within-10"
+    ]
+  },
+  {
+    "model": "ridge centered/whitened CLIP",
+    "regime": "cross",
+    "target": "selected",
+    "montage": "cyton8",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.032899999804794786,
+      "top5": 0.13349999934434892,
+      "top10": 0.2279000014066696
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.027199999801814555,
+        0.038999999877996745
+      ],
+      "top5": [
+        0.12039749888703227,
+        0.14739999849349258
+      ],
+      "top10": [
+        0.20889750167727472,
+        0.24840000569820403
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "W-cyton8-cross-01",
+      "W-cyton8-cross-02",
+      "W-cyton8-cross-03",
+      "W-cyton8-cross-04",
+      "W-cyton8-cross-05",
+      "W-cyton8-cross-06",
+      "W-cyton8-cross-07",
+      "W-cyton8-cross-08",
+      "W-cyton8-cross-09",
+      "W-cyton8-cross-10"
+    ]
+  },
+  {
+    "model": "ridge centered/whitened CLIP",
+    "regime": "within",
+    "target": "selected",
+    "montage": "ganglion4",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.04180000014603138,
+      "top5": 0.17000000178813934,
+      "top10": 0.2877999946475029
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.03549999967217445,
+        0.04710000045597553
+      ],
+      "top5": [
+        0.15860000252723694,
+        0.1817000016570091
+      ],
+      "top10": [
+        0.27319749638438223,
+        0.30249999463558197
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "W-ganglion4-within-01",
+      "W-ganglion4-within-02",
+      "W-ganglion4-within-03",
+      "W-ganglion4-within-04",
+      "W-ganglion4-within-05",
+      "W-ganglion4-within-06",
+      "W-ganglion4-within-07",
+      "W-ganglion4-within-08",
+      "W-ganglion4-within-09",
+      "W-ganglion4-within-10"
+    ]
+  },
+  {
+    "model": "ridge centered/whitened CLIP",
+    "regime": "cross",
+    "target": "selected",
+    "montage": "ganglion4",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.022600000351667406,
+      "top5": 0.09949999898672104,
+      "top10": 0.18550000190734864
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.019900000467896462,
+        0.02510000057518482
+      ],
+      "top5": [
+        0.0920999988913536,
+        0.10710249943658706
+      ],
+      "top10": [
+        0.17400000244379044,
+        0.19740000218153
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "W-ganglion4-cross-01",
+      "W-ganglion4-cross-02",
+      "W-ganglion4-cross-03",
+      "W-ganglion4-cross-04",
+      "W-ganglion4-cross-05",
+      "W-ganglion4-cross-06",
+      "W-ganglion4-cross-07",
+      "W-ganglion4-cross-08",
+      "W-ganglion4-cross-09",
+      "W-ganglion4-cross-10"
+    ]
+  },
+  {
+    "model": "full100Hz ridge with validation-selected CLIP geometry",
+    "regime": "within",
+    "target": "selected",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.07810000106692314,
+      "top5": 0.26389999836683276,
+      "top10": 0.4079999983310699
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.06910000070929527,
+        0.0876000009663403
+      ],
+      "top5": [
+        0.24379750080406665,
+        0.2845024953410029
+      ],
+      "top10": [
+        0.3841974978148937,
+        0.4321024980396032
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "H-full100hz-within-01",
+      "H-full100hz-within-02",
+      "H-full100hz-within-03",
+      "H-full100hz-within-04",
+      "H-full100hz-within-05",
+      "H-full100hz-within-06",
+      "H-full100hz-within-07",
+      "H-full100hz-within-08",
+      "H-full100hz-within-09",
+      "H-full100hz-within-10"
+    ]
+  },
+  {
+    "model": "full100Hz ridge with validation-selected CLIP geometry",
+    "regime": "cross",
+    "target": "selected",
+    "montage": "lab17",
+    "participants": 10,
+    "candidates": 100,
+    "mean": {
+      "top1": 0.03969999998807907,
+      "top5": 0.15359999909996985,
+      "top10": 0.2619000017642975
+    },
+    "participant_bootstrap_95ci": {
+      "top1": [
+        0.03210000041872263,
+        0.04849999976810068
+      ],
+      "top5": [
+        0.136599999666214,
+        0.17420249979943034
+      ],
+      "top10": [
+        0.23910000175237656,
+        0.28890000142157074
+      ]
+    },
+    "chance": {
+      "top1": 0.01,
+      "top5": 0.05,
+      "top10": 0.1
+    },
+    "runs": [
+      "H-full100hz-cross-01",
+      "H-full100hz-cross-02",
+      "H-full100hz-cross-03",
+      "H-full100hz-cross-04",
+      "H-full100hz-cross-05",
+      "H-full100hz-cross-06",
+      "H-full100hz-cross-07",
+      "H-full100hz-cross-08",
+      "H-full100hz-cross-09",
+      "H-full100hz-cross-10"
+    ]
+  }
+]

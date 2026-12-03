@@ -1,0 +1,11 @@
+{
+  "model_run": "F-nice-within-01",
+  "selection": "highest participant-1 validation top1 among completed cohort methods; earliest run breaks ties; no test metric used",
+  "validation_top1": 0.08299999684095383,
+  "subject": 1,
+  "trial": 0,
+  "example": "participant 1 first test-eligible dev trial in recorded order, fixed before final model selection; not chosen for correctness",
+  "evaluation_ground_truth": "cushion",
+  "top1_correct": true,
+  "ground_truth_policy": "evaluation annotation only; not supplied to encoder or language model; one example is not an accuracy estimate"
+}

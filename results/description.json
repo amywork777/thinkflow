@@ -1,13 +1,13 @@
 {
   "model": "Qwen/Qwen2.5-0.5B-Instruct",
   "input_concepts": [
-    "towel",
-    "salad",
-    "eggplant"
+    "cushion",
+    "leek",
+    "insole"
   ],
-  "unvalidated_llm_draft": "Possible visual candidates include a towel, a salad, and an eggplant. However, the EEG is uncertain.",
+  "unvalidated_llm_draft": "Possible visual candidates include cushions, leeks, and insoles. But the EEG is uncertain.",
   "mentions_all_candidates": true,
-  "description": "The EEG retrieval suggests towel, salad, eggplant as uncertain visual candidates. This does not establish what the person was thinking.",
+  "description": "The EEG retrieval suggests cushion, leek, insole as uncertain visual candidates. This does not establish what the person was thinking.",
   "description_source": "constrained template; model draft retained separately because factual faithfulness is not guaranteed",
   "used_ground_truth": false
 }
