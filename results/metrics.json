@@ -1,0 +1,28 @@
+{
+  "dataset": "THINGS-EEG2 derived dev subset, repurposed with local split",
+  "subject": 1,
+  "seed": 42,
+  "candidates": 200,
+  "train_n": 1200,
+  "validation_n": 400,
+  "test_n": 400,
+  "selected_epoch": 11,
+  "input": "4-repeat averaged epochs",
+  "split": "within subject, held-out photos/trials, seen concepts; NOT zero shot or cross subject",
+  "embedding": "256D signed hashed word embeddings (not CLIP)",
+  "top_k": {
+    "1": {
+      "accuracy": 0.0525,
+      "chance": 0.005
+    },
+    "5": {
+      "accuracy": 0.1275,
+      "chance": 0.025
+    },
+    "10": {
+      "accuracy": 0.22,
+      "chance": 0.05
+    }
+  },
+  "permutation_top1": 0.005
+}

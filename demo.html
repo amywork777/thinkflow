@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><title>Thinkflow · evaluation replay</title><style>body{background:#101c29;color:#e8eef4;font:18px system-ui;max-width:1000px;margin:60px auto;padding:24px}h1{font-size:48px}strong{font-size:38px;color:#7fe0c6}.cards{display:flex;gap:20px}.cards div{flex:1;background:#203244;padding:24px;border-radius:14px}pre{background:#203244;padding:24px;overflow:auto;font-size:14px}p{line-height:1.7}small{color:#a9bdce}</style><small>LOCAL RESEARCH PROTOTYPE · RECORDED EEG</small><h1>Signal → concepts → JSON</h1><p>Held-out visual-concept retrieval. This is not mind reading.</p><div class="cards"><div><h2>Top 1</h2><strong>5.25%</strong><p>Chance 0.5%</p></div><div><h2>Top 5</h2><strong>12.75%</strong><p>Chance 2.5%</p></div><div><h2>Top 10</h2><strong>22.00%</strong><p>Chance 5.0%</p></div></div><p>200 candidates · 400 held-out examples · one participant · four-repeat averaged EEG. Seen concepts, held-out examples. Lexical text embeddings, not CLIP.</p><h2>Replay: first held-out example</h2><p>This static report shows an actual saved inference. Ground truth is included for evaluation only and is not an input to the encoder. Category comes from candidate metadata; it is not separately decoded.</p><pre>{
+  &quot;schema_version&quot;: &quot;1.0&quot;,
+  &quot;task&quot;: &quot;stimulus_locked_visual_concept_retrieval&quot;,
+  &quot;not_mind_reading&quot;: true,
+  &quot;calibrated&quot;: false,
+  &quot;concepts&quot;: [
+    {
+      &quot;concept&quot;: &quot;airboat&quot;,
+      &quot;cosine_similarity&quot;: 0.2083709335700226
+    },
+    {
+      &quot;concept&quot;: &quot;rose&quot;,
+      &quot;cosine_similarity&quot;: 0.17809568943985893
+    },
+    {
+      &quot;concept&quot;: &quot;worm&quot;,
+      &quot;cosine_similarity&quot;: 0.17735736043635322
+    },
+    {
+      &quot;concept&quot;: &quot;outlet&quot;,
+      &quot;cosine_similarity&quot;: 0.1703411684249353
+    },
+    {
+      &quot;concept&quot;: &quot;hyena&quot;,
+      &quot;cosine_similarity&quot;: 0.1663352178111662
+    }
+  ],
+  &quot;attributes&quot;: {
+    &quot;category&quot;: {
+      &quot;value&quot;: null,
+      &quot;source&quot;: &quot;metadata_of_top_retrieved_concept&quot;,
+      &quot;independently_decoded&quot;: false
+    },
+    &quot;color&quot;: null,
+    &quot;intent&quot;: null,
+    &quot;emotion&quot;: null
+  },
+  &quot;limitations&quot;: [
+    &quot;Four-repeat averaged laboratory EEG; no consumer-headset validation&quot;,
+    &quot;Similarity is not probability&quot;
+  ],
+  &quot;evaluation_ground_truth&quot;: &quot;airboat&quot;
+}</pre><p>Run <code>python3 brain.py infer --epoch results/example_epoch.npy</code> in the repository to reproduce the result. Live acquisition is hardware-untested; no live decoding claim.</p>

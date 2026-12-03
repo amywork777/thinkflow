@@ -1,0 +1,9 @@
+data/*
+!data/SOURCE.md
+__pycache__/
+.venv/
+
+results/*.npy
+results/*.npz
+research_runs/
+.cache/

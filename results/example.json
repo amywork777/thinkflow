@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "task": "stimulus_locked_visual_concept_retrieval",
+  "not_mind_reading": true,
+  "calibrated": false,
+  "concepts": [
+    {
+      "concept": "airboat",
+      "cosine_similarity": 0.2083709335700226
+    },
+    {
+      "concept": "rose",
+      "cosine_similarity": 0.17809568943985893
+    },
+    {
+      "concept": "worm",
+      "cosine_similarity": 0.17735736043635322
+    },
+    {
+      "concept": "outlet",
+      "cosine_similarity": 0.1703411684249353
+    },
+    {
+      "concept": "hyena",
+      "cosine_similarity": 0.1663352178111662
+    }
+  ],
+  "attributes": {
+    "category": {
+      "value": null,
+      "source": "metadata_of_top_retrieved_concept",
+      "independently_decoded": false
+    },
+    "color": null,
+    "intent": null,
+    "emotion": null
+  },
+  "limitations": [
+    "Four-repeat averaged laboratory EEG; no consumer-headset validation",
+    "Similarity is not probability"
+  ],
+  "evaluation_ground_truth": "airboat"
+}
