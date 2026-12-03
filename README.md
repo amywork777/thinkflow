@@ -1,10 +1,10 @@
 # Thinkflow — local research prototype
 
-EEG → contrastively trained linear encoder → fixed text embeddings → ranked concepts and provenance-tagged JSON. MIT software; nothing published or uploaded. This is **not mind reading**, a reproduction of Sabi's model, or a consumer-ready decoder.
+EEG → contrastively trained linear encoder → fixed text embeddings → ranked concepts and provenance-tagged JSON. MIT software. Public source: https://github.com/amywork777/thinkflow. EEG samples and model binaries remain local. This is **not mind reading**, a reproduction of Sabi's model, or a consumer-ready decoder.
 
 ## Run
 
-Python 3.10+, NumPy. From this directory:
+Python 3.9+ for the baseline; Python 3.11 for the research suite. NumPy required. From this directory:
 
 ```sh
 python3 -m venv .venv
@@ -45,3 +45,13 @@ Read first: [Sabi research](https://mind.sabi.com/about), including its dynamica
 Data: [THINGS-EEG2 derivative](https://huggingface.co/datasets/Emulated-Inc/things-eeg-zero-shot-concepts), whose explicit CC BY 4.0 license and processing description are preserved in `data/SOURCE.md`. Archive SHA-256 is checked by download.sh. No images are needed or extracted. The mirror attributes EEG to Gifford, Dwivedi, Roig & Cichy (2022), *A large and rich EEG dataset for modeling human visual object recognition*, NeuroImage 264, 119754, https://doi.org/10.1016/j.neuroimage.2022.119754; concept metadata to Hebart et al. (2019), THINGS, https://doi.org/10.1371/journal.pone.0223792. Derived data/model artifacts retain this attribution; MIT applies only to original software. Original THINGS images can have separate terms; the mirror's CC0 photo claim is not needed for this run. The mirror's license declaration was checked, not independently legally audited.
 
 Treat participant EEG as sensitive. Capture only with consent. This prototype provides no medical or psychological assessment and performs no actions based on decoded output.
+
+## Expanded investigation
+
+`EXPERIMENTS.md` records all runs. `protocol.json` freezes 1,254 train, 100 validation and 100 test concepts. The labeled mirror dev partition is re-split; the upstream test partition is unlabeled and unused. Chance for the new 100-candidate evaluation is 1% / 5% / 10%. Do not compare directly with the initial 200-candidate seen-concept baseline. Prior exploratory use means this is internal evaluation rather than an untouched external benchmark.
+
+Install `requirements-research.lock` in an isolated Python 3.11 environment. Download data-001.tar from the same mirror (SHA-256 in EXPERIMENTS.md), extract it under data/, and extract images/ from data-000.tar. Run `prepare_research.py`, then `prepare_embeddings.py`, then `research.py --id UNIQUE_RUN --model ridge --subject 1 --target joint`. All heavy jobs must run sequentially. Cached model weights and EEG stay ignored by Git. CLIP is OpenAI ViT-B/32 via OpenCLIP, frozen image/text targets; representative CC0 photos differ from the exact stimuli.
+
+Neural models are compact original implementations inspired by temporal/spatial NICE and EEGNet designs, plus a temporal transformer. They are not exact reproductions or pretrained ATM/NICE weights. References: https://github.com/eeyhsong/NICE-EEG (MIT), https://github.com/dongyangli-del/EEG_Image_decode, https://github.com/braindecode/braindecode. No upstream model code is copied. CLIP: https://github.com/mlfoundations/open_clip; OpenAI CLIP weights use their upstream terms. CC0 photo attribution: Stoinski, Perkuhn & Hebart, THINGSplus, https://doi.org/10.3758/s13428-023-02110-8 (see data/SOURCE.md).
+
+Optional local language step: `python describe.py results/example.json`. Uses google/flan-t5-small (Apache 2.0) locally. It excludes evaluation ground truth and retains the unvalidated LLM draft separately from a constrained description. Generated prose adds no neural evidence.

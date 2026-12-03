@@ -11,3 +11,10 @@ Verified data-001.tar SHA-256 e86e488562d3f846a2a1d63f01a4d079093437da005c1b463f
 
 ## Publication
 Public history deliberately excludes EEG samples and binary model artifacts following automatic approval review. These remain local and reproducible from the licensed download. No tweets or other posts.
+
+## Preregistered sequential suite
+- R: ridge alignment; text, image and equal image/text targets; within and cross-subject; all 10 participants. Alpha grid 1,10,100,1000,10000 chosen only by validation.
+- N: MLP, EEGNet-style depthwise convolution, NICE-style temporal/spatial convolution, temporal transformer; with/without channel dropout + Gaussian noise. 20 epochs, subject 1, joint targets. Epoch chosen on validation. Architecture selected by validation, then F runs across all subjects and both regimes.
+- E: equal-weight ensemble of nine source-subject ridge models; excludes target subject. No weight fitting on test.
+- S: separate seen-concept, held-out-photo evaluation on 1,254 candidates. Distinct task and chance level.
+These compact binned encoders are architecture experiments, not reproductions of published ATM/NICE results. All experiments use 4-repeat averages. Test results are logged transparently, not used for selection.
