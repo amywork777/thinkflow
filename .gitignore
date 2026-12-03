@@ -11,3 +11,5 @@ research_runs/
 *.log
 
 sessions/
+
+.pause-research

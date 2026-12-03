@@ -1,0 +1,11 @@
+# Interpretation and next experiments
+
+This is a deliberately bounded local investigation, not a claim to have exhausted EEG decoding research. The held-out task is concept retrieval with one representative image per concept. Published ATM/NICE image-retrieval numbers use other targets, data splits, temporal resolutions and averaging; they cannot be pasted into this report or compared as if equivalent.
+
+The biggest unresolved data issue is preprocessing provenance: the mirror supplies already preprocessed/whitened epochs. We fit all *additional* normalization on training EEG only, but cannot certify that upstream whitening was fit without broader session information. Reprocessing original raw recordings with train-only transforms is necessary for a stronger leakage audit. The initial baseline used the mirror's dev concepts before the expanded split; the expanded evaluation is internal and transparent, not an untouched external benchmark.
+
+The next major accuracy opportunity is matching each EEG trial to its exact stimulus image, rather than a concept representative. That requires recovering and verifying stimulus identity and its applicable image terms. This investigation does not infer a photo mapping from EEG values or leak test labels into training. Full-resolution EEG, multiple participant sessions, repeated seeds, physical dry-electrode data and precise display timing remain essential follow-ups.
+
+Every reported chance level is k divided by the candidate count. Four-repeat photo averages are distinct from averaging ten photos of one labeled concept (40 presentations). The latter is an experimental upper-bound style analysis with supplied grouping, not a live decoding feature. Confidence intervals across ten participants describe this sample, not the entire population. Category attributes looked up from a retrieved concept are not independent neural evidence. LLM descriptions do not improve EEG retrieval accuracy.
+
+The consumer calibration path uses repeated word cues and a separate classifier. It does not reproduce CLIP retrieval and cannot establish free-thought decoding. A small held-out block exceeding chance is only a development check, not validation of continuous predictions or a statistical significance claim.

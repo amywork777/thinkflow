@@ -39,12 +39,15 @@ def electronics_base():
  s=rounded_box(74,74,25,7)
  s-=bd.Pos(0,0,2)*rounded_box(70,70,25,5)
  # Recessed board shelf posts; board retained by insulating straps, not guessed hole sizes.
- for x in [-29,29]:
-  for y in [-29,29]:s+=bd.Pos(x,y,2)*bd.Cylinder(3,10,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
+ for x in [-26,26]:
+  for y in [-14,14]:s+=bd.Pos(x,y,2)*bd.Cylinder(3,10,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
+ # Narrow slots for insulating retention ties; physical component clearance still required.
+ for x in [-36,36]:
+  for y in [-8,8]:s-=bd.Pos(x,y,14)*bd.Box(6,4,2)
  # Lid screw pillars outside the octagonal PCB envelope.
  for x in [-32,32]:
   for y in [-32,32]:
-   post=bd.Pos(x,y,2)*bd.Cylinder(3.2,23,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
+   post=bd.Pos(x,y,2)*bd.Cylinder(4.0,23,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN))
    post-=bd.Pos(x,y,4)*bd.Cylinder(1.05,24,align=(bd.Align.CENTER,bd.Align.CENTER,bd.Align.MIN));s+=post
  # Open-topped lead exit prints without a roof; lid closes it.
  s-=bd.Pos(0,-36,22)*bd.Box(25,8,10)

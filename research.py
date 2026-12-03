@@ -80,6 +80,9 @@ def run(args):
  record(row)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--id',required=True);p.add_argument('--model',choices=['ridge','mlp','eegnet','nice','transformer'],default='ridge');p.add_argument('--target',choices=['text','image','joint'],default='joint');p.add_argument('--regime',choices=['within','cross'],default='within');p.add_argument('--subject',type=int,default=1);p.add_argument('--seed',type=int,default=42);p.add_argument('--epochs',type=int,default=15);p.add_argument('--augment',action='store_true');a=p.parse_args()
+ if (P/'.pause-research').exists():
+  print('Paused between experiments for sequential CAD/render work.',flush=True)
+  while (P/'.pause-research').exists():time.sleep(1)
  try:run(a)
  except Exception as exc:
   record({'id':a.id,'status':'failed','error':str(exc),'configuration':vars(a)});raise
