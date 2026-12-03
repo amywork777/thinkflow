@@ -67,6 +67,8 @@ Local sources can suggest broad categories such as fixing a bug, explaining, sum
 
 Calibration removes the class-specific prompt before the recorded imagination interval, then trains a small bandpower classifier with chronological training/validation/test blocks and a rest class. Intent JSON can become a **confirmed suggestion** for an LLM client. It always carries a confirmation requirement; a decoded yes/no is not action authorization. Physical headset operation and spontaneous intent decoding remain unvalidated. [Protocol, privacy details, JSON adapter and public imagined-speech benchmark](personal/README.md).
 
+The public one-participant Inner Speech pilot scored **30% (12/40) test accuracy versus 25% chance**; 95% binomial interval 16.6–46.5%, one-sided p=0.285. This is **not convincing evidence above chance**. Twenty shuffled-training-label controls averaged 24.75%. Session counts were 79/80/40 train/validation/test after one training trial failed the fixed quality check. This uses 128 laboratory channels and four imagined direction words, not a personal AI-intent vocabulary or dry-electrode headset. [Full results](results/intent-benchmark.json).
+
 ## Results and evaluation
 
 <!-- RESULTS_START -->

@@ -1,0 +1,52 @@
+{
+  "dataset": "Inner Speech / OpenNeuro ds003626",
+  "source": "https://openneuro.org/datasets/ds003626",
+  "paper": "https://doi.org/10.1038/s41597-022-01147-2",
+  "license": "CC0-1.0",
+  "authors": [
+    "Nicolas Nieto",
+    "Victoria Peterson",
+    "Hugo Rufiner",
+    "Juan Kamienkowski",
+    "Ruben Spies"
+  ],
+  "mirror_revision": "e0a07f44c3bc1118f31d830b66a37c74b586c118",
+  "files": [
+    {
+      "file": "sub-01_ses-01_eeg-epo.fif",
+      "url": "https://huggingface.co/datasets/raei/Nieto-2022-ThinkingOutLoudOpenAccessEEGBasedBCIDatasetInnerSpeech/resolve/e0a07f44c3bc1118f31d830b66a37c74b586c118/derivatives/sub-01/ses-01/sub-01_ses-01_eeg-epo.fif",
+      "sha256": "e50ad5855b79995e18af313afa75ada2dc947768b1e0c85fef71aa4e02b65946",
+      "bytes": 236165355
+    },
+    {
+      "file": "sub-01_ses-01_events.dat",
+      "url": "https://huggingface.co/datasets/raei/Nieto-2022-ThinkingOutLoudOpenAccessEEGBasedBCIDatasetInnerSpeech/resolve/e0a07f44c3bc1118f31d830b66a37c74b586c118/derivatives/sub-01/ses-01/sub-01_ses-01_events.dat",
+      "sha256": "bc8b6e02b45347903a2da87b327539eefe528e663f4dc22d73417fe0ce61da00",
+      "bytes": 6813
+    },
+    {
+      "file": "sub-01_ses-02_eeg-epo.fif",
+      "url": "https://huggingface.co/datasets/raei/Nieto-2022-ThinkingOutLoudOpenAccessEEGBasedBCIDatasetInnerSpeech/resolve/e0a07f44c3bc1118f31d830b66a37c74b586c118/derivatives/sub-01/ses-02/sub-01_ses-02_eeg-epo.fif",
+      "sha256": "08f54d2658d6278edbcf841c9374cf22b27ceb7614a295e42e84ecd5d414b11a",
+      "bytes": 236164497
+    },
+    {
+      "file": "sub-01_ses-02_events.dat",
+      "url": "https://huggingface.co/datasets/raei/Nieto-2022-ThinkingOutLoudOpenAccessEEGBasedBCIDatasetInnerSpeech/resolve/e0a07f44c3bc1118f31d830b66a37c74b586c118/derivatives/sub-01/ses-02/sub-01_ses-02_events.dat",
+      "sha256": "b99db3affbeca9ee8e4c8b08e77abc059f218aadbf88d9b36414693a0e682ec9",
+      "bytes": 6804
+    },
+    {
+      "file": "sub-01_ses-03_eeg-epo.fif",
+      "url": "https://huggingface.co/datasets/raei/Nieto-2022-ThinkingOutLoudOpenAccessEEGBasedBCIDatasetInnerSpeech/resolve/e0a07f44c3bc1118f31d830b66a37c74b586c118/derivatives/sub-01/ses-03/sub-01_ses-03_eeg-epo.fif",
+      "sha256": "df195d0703b6b29d377929435bd0f62821a874604c251569fff8aad1cb06e55b",
+      "bytes": 118089889
+    },
+    {
+      "file": "sub-01_ses-03_events.dat",
+      "url": "https://huggingface.co/datasets/raei/Nieto-2022-ThinkingOutLoudOpenAccessEEGBasedBCIDatasetInnerSpeech/resolve/e0a07f44c3bc1118f31d830b66a37c74b586c118/derivatives/sub-01/ses-03/sub-01_ses-03_events.dat",
+      "sha256": "86ee4b8d474f86786e4169aeba0077a1f90775ebf69177b610567b60404b3c43",
+      "bytes": 3511
+    }
+  ]
+}

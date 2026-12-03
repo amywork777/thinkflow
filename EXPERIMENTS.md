@@ -8156,3 +8156,124 @@ Eight synthetic classes, 15 balanced chronological blocks, 72/24/24 train/valida
 ## Hardware visualization revision — artist meshes
 
 Replaced generated garment drafts with attributed CC BY 4.0 artist meshes. Discarded a draft with a visible lining edge and a draft exploded view with a battery below the ground plane; corrected lining placement and separation before final rendering. Studio's Blender process crashed under sandbox restrictions; the same isolated factory-scene render worked with authorized local execution. Renders use CPU and run strictly one at a time. These are illustrative mesh assemblies; prior analytic garment containment checks do not validate their physical fit.
+
+### I001 loader failure (before any fit or metrics)
+MNE refused cropping a lazy epoch. Fixed by loading only the selected single trial before cropping, preserving bounded memory. No model or split settings changed.
+
+## I001 — public inner-speech session-held-out pilot
+```json
+{
+  "dataset": "Inner Speech ds003626; public CC0 derivative",
+  "subject": "sub-01",
+  "classes": [
+    "up",
+    "down",
+    "right",
+    "left"
+  ],
+  "condition": "inner speech only (event metadata condition 1)",
+  "channels": 128,
+  "epoch": "1\u20133.5 seconds after trial tag; one non-overlapping example per trial",
+  "split": {
+    "train": "ses-01",
+    "validation": "ses-02",
+    "test": "ses-03"
+  },
+  "n": [
+    79,
+    80,
+    40
+  ],
+  "quality_rejected": [
+    1,
+    0,
+    0
+  ],
+  "model": "same log-bandpower + train-only scaler + logistic regression family as personal mode",
+  "selected_C": 1.0,
+  "search": [
+    {
+      "C": 0.01,
+      "validation_balanced_accuracy": 0.30000000000000004
+    },
+    {
+      "C": 0.1,
+      "validation_balanced_accuracy": 0.32499999999999996
+    },
+    {
+      "C": 1.0,
+      "validation_balanced_accuracy": 0.36250000000000004
+    },
+    {
+      "C": 10.0,
+      "validation_balanced_accuracy": 0.3125
+    }
+  ],
+  "validation_balanced_accuracy": 0.36250000000000004,
+  "test_accuracy": 0.3,
+  "test_balanced_accuracy": 0.3,
+  "chance": 0.25,
+  "test_binomial_95ci": [
+    0.16562720439323564,
+    0.4653162852541244
+  ],
+  "confusion_matrix": [
+    [
+      5,
+      1,
+      3,
+      1
+    ],
+    [
+      4,
+      3,
+      2,
+      1
+    ],
+    [
+      5,
+      1,
+      2,
+      2
+    ],
+    [
+      4,
+      3,
+      1,
+      2
+    ]
+  ],
+  "shuffled_training_labels_mean_balanced_accuracy": 0.2475,
+  "shuffled_training_labels_runs": [
+    0.35000000000000003,
+    0.07500000000000001,
+    0.175,
+    0.3,
+    0.275,
+    0.2,
+    0.225,
+    0.32499999999999996,
+    0.22499999999999998,
+    0.225,
+    0.25,
+    0.25,
+    0.19999999999999998,
+    0.325,
+    0.225,
+    0.17500000000000002,
+    0.275,
+    0.27499999999999997,
+    0.225,
+    0.375
+  ],
+  "limits": [
+    "One participant pilot, not a cohort result",
+    "Laboratory 128-channel data; not consumer dry electrodes",
+    "Direction-word imagery is not personalized AI intent",
+    "Released preprocessing is not independently reproduced; per-session upstream artifact transforms may use held-out-session unlabeled data",
+    "No test-driven hyperparameter adjustment; no transfer claim to personal vocabulary"
+  ]
+}
+```
+
+I001 interpretation: The public one-participant Inner Speech pilot scored **30% (12/40) test accuracy versus 25% chance**; 95% binomial interval 16.6–46.5%, one-sided p=0.285. This is **not convincing evidence above chance**. Twenty shuffled-training-label controls averaged 24.75%. Session counts were 79/80/40 train/validation/test after one training trial failed the fixed quality check. This uses 128 laboratory channels and four imagined direction words, not a personal AI-intent vocabulary or dry-electrode headset. [Full results](results/intent-benchmark.json).

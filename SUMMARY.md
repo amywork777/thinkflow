@@ -19,3 +19,9 @@ The offline demo is `demo.html`. Studio-openable hardware, STEP/STL exports, con
 The synthetic one-command calibration/stream path was exercised; physical BrainFlow and LSL paths remain untested. A local Qwen verbalizer was exercised, with unvalidated prose separate from a constrained description. No model can establish free thoughts, intent or emotions from these results.
 
 Evaluation limits: re-split public dev data, prior baseline exploration, unaudited upstream whitening, one training seed, representative rather than exact stimulus photos, and overlapping cross-subject training sets. Neural architecture selection used subject 1 validation data. Sparse-channel tests reuse lab EEG and do not measure consumer dry electrodes. Original code/CAD is MIT; artist garment meshes and visual dataset attribution remain CC BY. No EEG samples or model binaries were published.
+
+## Personal intent extension
+
+The public one-participant Inner Speech pilot scored **30% (12/40) test accuracy versus 25% chance**; 95% binomial interval 16.6–46.5%, one-sided p=0.285. This is **not convincing evidence above chance**. Twenty shuffled-training-label controls averaged 24.75%. Session counts were 79/80/40 train/validation/test after one training trial failed the fixed quality check. This uses 128 laboratory channels and four imagined direction words, not a personal AI-intent vocabulary or dry-electrode headset. [Full results](results/intent-benchmark.json).
+
+The local-only extractor, prompted per-user calibration, abstaining JSON and draft-only client adapter are implemented. All 15 repository tests passed. Personal data and derived vocabulary stay outside Git under `~/.thinkflow/`; public examples are synthetic. Six attributed artist-mesh renders and Studio-openable assemblies are in `hardware/`. Physical fit and consumer capture remain untested.

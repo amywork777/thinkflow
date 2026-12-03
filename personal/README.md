@@ -60,3 +60,9 @@ uv pip install --python .venv/bin/python -r requirements-intent-benchmark.txt
 ```
 
 The predeclared pilot uses subject 01, inner-speech condition only, four direction words (25% chance), all 128 EEG channels and 1–3.5 seconds of each trial. Train session 1, validate session 2, test session 3; one example per trial and no overlapping windows. It uses the same feature/classifier family as personal mode. It is a one-person laboratory pilot, not a cohort benchmark, dry-electrode validation, or evidence that an AI-intent vocabulary transfers. Released upstream preprocessing is not independently reproduced; any per-session artifact transform may use unlabeled held-out-session data. “Session” here means dataset recording sessions, not a claim of separate-day testing.
+
+### Measured pilot result
+
+The public one-participant Inner Speech pilot scored **30% (12/40) test accuracy versus 25% chance**; 95% binomial interval 16.6–46.5%, one-sided p=0.285. This is **not convincing evidence above chance**. Twenty shuffled-training-label controls averaged 24.75%. Session counts were 79/80/40 train/validation/test after one training trial failed the fixed quality check. This uses 128 laboratory channels and four imagined direction words, not a personal AI-intent vocabulary or dry-electrode headset. [Full results](../results/intent-benchmark.json).
+
+The synthetic software test separately scored 100% on artificial class-dependent sine waves (12.5% chance); its shuffled-label control scored 25% on only 24 test examples. Synthetic models always abstain. Neither number estimates human performance.
