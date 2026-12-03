@@ -1,0 +1,6 @@
+{
+  "selection_rule": "max subject-1 validation top1; no test selection",
+  "run": "N-nice-s01-aug1",
+  "model": "nice",
+  "augment": true
+}

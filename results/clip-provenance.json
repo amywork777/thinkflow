@@ -1,0 +1,9 @@
+{
+  "model": "ViT-B-32",
+  "pretrained": "openai",
+  "library": "4.2.2",
+  "torch": "2.15.0",
+  "prompt": "a photo of a {word}",
+  "image_target": "one CC0 representative per concept; NOT the exact stimulus photograph",
+  "sha256": "9beade0dbc2978263aae4a6f9c9d7be456f4cb15efd91279f8ed95379c5068d7"
+}
