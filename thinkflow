@@ -2,6 +2,9 @@
 # Local-only bootstrap; no settings changes and no global Python packages.
 set -eu
 cd "$(dirname "$0")"
+if [ "${1:-}" = picker ] && [ -n "${THINKFLOW_PYTHON:-}" ]; then
+ shift; exec "$THINKFLOW_PYTHON" -m ssvep.server "$@"
+fi
 if [ "${1:-}" = intents-extract ]; then
  shift
  if [ -x .venv/bin/python ]; then exec .venv/bin/python -m personal.extract "$@"; fi
@@ -16,9 +19,10 @@ if ! .venv/bin/python -c 'import numpy,scipy,sklearn,brainflow,pkg_resources' >/
  else .venv/bin/python -m pip install -r requirements-live.txt; fi
 fi
 case "${1:-help}" in
+ picker) shift; exec .venv/bin/python -m ssvep.server "$@" ;;
  intents-extract) shift; exec .venv/bin/python -m personal.extract "$@" ;;
  intent-demo|intent-calibrate|intent-stream) mode=${1#intent-}; shift; exec .venv/bin/python -m personal.cli "$mode" "$@" ;;
  demo) shift; exec .venv/bin/python calibrate_stream.py --synthetic --quick "$@" ;;
  calibrate-stream) shift; exec .venv/bin/python calibrate_stream.py "$@" ;;
- *) printf '%s\n' 'Thinkflow — local EEG experiments' './thinkflow intents-extract' './thinkflow intent-demo' './thinkflow intent-calibrate --board cyton --port /dev/cu.YOUR_DONGLE' './thinkflow intent-stream --board cyton --port /dev/cu.YOUR_DONGLE --model ~/.thinkflow/sessions/YOUR_SESSION' './thinkflow demo' './thinkflow calibrate-stream --board cyton --port /dev/cu.YOUR_DONGLE' 'Use --board ganglion for Ganglion and its required dongle. Hardware untested.' ;;
+ *) printf '%s\n' 'Thinkflow — local EEG experiments' './thinkflow picker --board synthetic' './thinkflow intents-extract' './thinkflow intent-demo' './thinkflow intent-calibrate --board cyton --port /dev/cu.YOUR_DONGLE' './thinkflow intent-stream --board cyton --port /dev/cu.YOUR_DONGLE --model ~/.thinkflow/sessions/YOUR_SESSION' './thinkflow demo' './thinkflow calibrate-stream --board cyton --port /dev/cu.YOUR_DONGLE' 'Use --board ganglion for Ganglion and its required dongle. Hardware untested.' ;;
 esac
