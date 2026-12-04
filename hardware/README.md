@@ -41,3 +41,7 @@ The electronics tray is 74 × 74 × 25 mm, excluding its textile ears. Supports 
 Five original printable parts passed general PETG geometry checks. The previous analytic-envelope containment check applies **only to the legacy CAD reference**, not the newly downloaded garments. No mesh render proves scalp clearance, wiring safety or wearable comfort. See [checks](CHECKS.md) and [priced BOM](BOM.md).
 
 Consumer dry electrodes, hair, motion and fewer channels are expected to degrade decoding relative to averaged lab data. No consumer-headset accuracy or imagined-intent accuracy has been established on this assembly.
+
+## SSVEP montage
+
+The new [SSVEP picker](../ssvep/README.md) can use two existing O1/O2 contacts. Its four/six/eight-channel laboratory comparisons also use **Oz**, which is not in this original eight-pod layout. Relocate and individually fit a pod at Oz to match those comparisons; Pz and Oz are not interchangeable labels. Other posterior mappings are accepted by the software but their performance is not the reported montage comparison. The images have not been silently relabeled.

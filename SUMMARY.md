@@ -2,6 +2,17 @@
 
 Public source: https://github.com/amywork777/thinkflow
 
+
+## SSVEP intent picker
+
+The headline mode is now explicit visual target selection with local CCA/FBCCA/TRCA, quality checks, a short calibration, abstention, dwell, and separate manual confirmation. Run `./thinkflow picker --board synthetic`; the default demo does not flicker and never emits actionable intent. Real flicker has a photosensitive-epilepsy warning and requires explicit opt-in. No mode is medically certified or foolproof.
+
+Across ten predeclared Tsinghua participants and seven targets (14.3% chance), two-second FBCCA accuracy was 72.9% / 93.6% / 92.1% / 95.0% for 2 / 4 / 6 / 8 channels. Estimated ITR with one extra second was 28.4 / 47.7 / 46.0 / 49.0 bits/min. All 480 participant/configuration results and 48 aggregate configurations are retained in results/ssvep-*. Full protocol: ssvep/README.md. These are lab forced-choice results, not wearable, rest-rejection or end-to-end UI accuracy; ITR excludes variable dwell/confirmation. Eight participants had prior SSVEP experience.
+
+All 24 unit tests pass; a fresh-profile headless synthetic UI check passed without enabling flicker. Real boards, physical electrode fit and photodiode timing remain untested. Cerelog requires a separate vendor BrainFlow fork; PiEEG requires Raspberry Pi SPI support. Public examples and screenshots are synthetic. No private vocabulary is included.
+
+## Earlier visual-concept investigation
+
 Completed **188 visual-concept experiments** across ten participants. The best observed mean test results are below; selecting the headline family after comparing test results is exploratory, not a new unbiased confirmation. Hyperparameters within each run were selected on validation.
 
 | Evaluation | Model | Top 1 | Top 5 | Top 10 |

@@ -1,0 +1,16 @@
+{
+  "synthetic_only": true,
+  "flicker_enabled": false,
+  "checks": [
+    "static initial screen",
+    "eight controls",
+    "quality rows",
+    "warning gate",
+    "injected synthetic target",
+    "dwell then separate confirmation",
+    "synthetic output abstains",
+    "CSRF rejection",
+    "Escape stops"
+  ],
+  "browser_errors": []
+}

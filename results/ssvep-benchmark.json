@@ -1,0 +1,470 @@
+{
+  "protocol": "Predeclared subjects 1\u201310; seven targets 8.2\u201314.2 Hz; first 4 blocks TRCA training, final 2 blocks test for all methods; fixed +140ms latency after 500ms pre-stimulus",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "frequencies": [
+    8.2,
+    9.2,
+    10.2,
+    11.2,
+    12.2,
+    13.2,
+    14.2
+  ],
+  "chance": 0.14285714285714285,
+  "test_trials_per_participant": 14,
+  "seconds": 21.288713932037354,
+  "groups": [
+    {
+      "method": "cca",
+      "channels": 2,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.35,
+      "itr_window_only_bits_min": 35.96058844435363,
+      "itr_plus_1s_overhead_bits_min": 11.986862814784544
+    },
+    {
+      "method": "cca",
+      "channels": 2,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.5857142857142857,
+      "itr_window_only_bits_min": 56.56510761375481,
+      "itr_plus_1s_overhead_bits_min": 28.282553806877406
+    },
+    {
+      "method": "cca",
+      "channels": 2,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.6785714285714286,
+      "itr_window_only_bits_min": 37.33502160815693,
+      "itr_plus_1s_overhead_bits_min": 24.89001440543795
+    },
+    {
+      "method": "cca",
+      "channels": 2,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.75,
+      "itr_window_only_bits_min": 30.354795196639344,
+      "itr_plus_1s_overhead_bits_min": 22.766096397479508
+    },
+    {
+      "method": "cca",
+      "channels": 4,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.45,
+      "itr_window_only_bits_min": 56.072166990427775,
+      "itr_plus_1s_overhead_bits_min": 18.69072233014259
+    },
+    {
+      "method": "cca",
+      "channels": 4,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.7857142857142857,
+      "itr_window_only_bits_min": 98.05669566125952,
+      "itr_plus_1s_overhead_bits_min": 49.02834783062976
+    },
+    {
+      "method": "cca",
+      "channels": 4,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.8714285714285713,
+      "itr_window_only_bits_min": 62.861893867117075,
+      "itr_plus_1s_overhead_bits_min": 41.90792924474472
+    },
+    {
+      "method": "cca",
+      "channels": 4,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9571428571428571,
+      "itr_window_only_bits_min": 50.72024585398004,
+      "itr_plus_1s_overhead_bits_min": 38.040184390485024
+    },
+    {
+      "method": "cca",
+      "channels": 6,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.45,
+      "itr_window_only_bits_min": 62.46855936908482,
+      "itr_plus_1s_overhead_bits_min": 20.822853123028274
+    },
+    {
+      "method": "cca",
+      "channels": 6,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.8214285714285714,
+      "itr_window_only_bits_min": 108.9712337677515,
+      "itr_plus_1s_overhead_bits_min": 54.48561688387575
+    },
+    {
+      "method": "cca",
+      "channels": 6,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.9,
+      "itr_window_only_bits_min": 65.82879023881392,
+      "itr_plus_1s_overhead_bits_min": 43.88586015920927
+    },
+    {
+      "method": "cca",
+      "channels": 6,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9714285714285715,
+      "itr_window_only_bits_min": 51.70011839904156,
+      "itr_plus_1s_overhead_bits_min": 38.775088799281164
+    },
+    {
+      "method": "cca",
+      "channels": 8,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.40714285714285714,
+      "itr_window_only_bits_min": 51.58420758861233,
+      "itr_plus_1s_overhead_bits_min": 17.19473586287078
+    },
+    {
+      "method": "cca",
+      "channels": 8,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.7571428571428571,
+      "itr_window_only_bits_min": 93.8595678103812,
+      "itr_plus_1s_overhead_bits_min": 46.9297839051906
+    },
+    {
+      "method": "cca",
+      "channels": 8,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.8785714285714284,
+      "itr_window_only_bits_min": 63.68420577856491,
+      "itr_plus_1s_overhead_bits_min": 42.45613718570994
+    },
+    {
+      "method": "cca",
+      "channels": 8,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9785714285714286,
+      "itr_window_only_bits_min": 52.8118634095692,
+      "itr_plus_1s_overhead_bits_min": 39.60889755717689
+    },
+    {
+      "method": "fbcca",
+      "channels": 2,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.3714285714285714,
+      "itr_window_only_bits_min": 41.89273539903187,
+      "itr_plus_1s_overhead_bits_min": 13.964245133010621
+    },
+    {
+      "method": "fbcca",
+      "channels": 2,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.6142857142857142,
+      "itr_window_only_bits_min": 66.47080840854366,
+      "itr_plus_1s_overhead_bits_min": 33.23540420427183
+    },
+    {
+      "method": "fbcca",
+      "channels": 2,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.7285714285714285,
+      "itr_window_only_bits_min": 42.64319642532227,
+      "itr_plus_1s_overhead_bits_min": 28.428797616881514
+    },
+    {
+      "method": "fbcca",
+      "channels": 2,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.7785714285714285,
+      "itr_window_only_bits_min": 32.86587832699968,
+      "itr_plus_1s_overhead_bits_min": 24.649408745249755
+    },
+    {
+      "method": "fbcca",
+      "channels": 4,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.5357142857142857,
+      "itr_window_only_bits_min": 86.69153345431309,
+      "itr_plus_1s_overhead_bits_min": 28.897177818104364
+    },
+    {
+      "method": "fbcca",
+      "channels": 4,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.8214285714285715,
+      "itr_window_only_bits_min": 105.69412022040099,
+      "itr_plus_1s_overhead_bits_min": 52.847060110200495
+    },
+    {
+      "method": "fbcca",
+      "channels": 4,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.9357142857142856,
+      "itr_window_only_bits_min": 71.52989185769398,
+      "itr_plus_1s_overhead_bits_min": 47.68659457179599
+    },
+    {
+      "method": "fbcca",
+      "channels": 4,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9785714285714286,
+      "itr_window_only_bits_min": 53.11344715896803,
+      "itr_plus_1s_overhead_bits_min": 39.83508536922603
+    },
+    {
+      "method": "fbcca",
+      "channels": 6,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.5142857142857142,
+      "itr_window_only_bits_min": 78.32765855302345,
+      "itr_plus_1s_overhead_bits_min": 26.10921951767449
+    },
+    {
+      "method": "fbcca",
+      "channels": 6,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.8642857142857142,
+      "itr_window_only_bits_min": 120.47665936691587,
+      "itr_plus_1s_overhead_bits_min": 60.238329683457934
+    },
+    {
+      "method": "fbcca",
+      "channels": 6,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.9214285714285715,
+      "itr_window_only_bits_min": 68.96621657219764,
+      "itr_plus_1s_overhead_bits_min": 45.97747771479843
+    },
+    {
+      "method": "fbcca",
+      "channels": 6,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9928571428571429,
+      "itr_window_only_bits_min": 55.03535343062445,
+      "itr_plus_1s_overhead_bits_min": 41.27651507296834
+    },
+    {
+      "method": "fbcca",
+      "channels": 8,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.4,
+      "itr_window_only_bits_min": 47.17747809377187,
+      "itr_plus_1s_overhead_bits_min": 15.72582603125729
+    },
+    {
+      "method": "fbcca",
+      "channels": 8,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.8214285714285714,
+      "itr_window_only_bits_min": 107.01349287208798,
+      "itr_plus_1s_overhead_bits_min": 53.50674643604399
+    },
+    {
+      "method": "fbcca",
+      "channels": 8,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.95,
+      "itr_window_only_bits_min": 73.45207629938456,
+      "itr_plus_1s_overhead_bits_min": 48.96805086625636
+    },
+    {
+      "method": "fbcca",
+      "channels": 8,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9928571428571429,
+      "itr_window_only_bits_min": 55.03535343062445,
+      "itr_plus_1s_overhead_bits_min": 41.27651507296834
+    },
+    {
+      "method": "trca",
+      "channels": 2,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.2857142857142857,
+      "itr_window_only_bits_min": 19.524828758778703,
+      "itr_plus_1s_overhead_bits_min": 6.508276252926234
+    },
+    {
+      "method": "trca",
+      "channels": 2,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.4999999999999999,
+      "itr_window_only_bits_min": 44.176894462448196,
+      "itr_plus_1s_overhead_bits_min": 22.088447231224098
+    },
+    {
+      "method": "trca",
+      "channels": 2,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.6428571428571429,
+      "itr_window_only_bits_min": 36.838537144781085,
+      "itr_plus_1s_overhead_bits_min": 24.55902476318739
+    },
+    {
+      "method": "trca",
+      "channels": 2,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.7071428571428571,
+      "itr_window_only_bits_min": 28.501991029426097,
+      "itr_plus_1s_overhead_bits_min": 21.37649327206957
+    },
+    {
+      "method": "trca",
+      "channels": 4,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.6142857142857142,
+      "itr_window_only_bits_min": 118.68450331218703,
+      "itr_plus_1s_overhead_bits_min": 39.561501104062344
+    },
+    {
+      "method": "trca",
+      "channels": 4,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.9357142857142857,
+      "itr_window_only_bits_min": 143.91943408641268,
+      "itr_plus_1s_overhead_bits_min": 71.95971704320634
+    },
+    {
+      "method": "trca",
+      "channels": 4,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.9642857142857142,
+      "itr_window_only_bits_min": 78.63018710637213,
+      "itr_plus_1s_overhead_bits_min": 52.42012473758142
+    },
+    {
+      "method": "trca",
+      "channels": 4,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9714285714285713,
+      "itr_window_only_bits_min": 52.9437358750353,
+      "itr_plus_1s_overhead_bits_min": 39.70780190627647
+    },
+    {
+      "method": "trca",
+      "channels": 6,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.6785714285714286,
+      "itr_window_only_bits_min": 149.7047046766274,
+      "itr_plus_1s_overhead_bits_min": 49.90156822554247
+    },
+    {
+      "method": "trca",
+      "channels": 6,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.9571428571428573,
+      "itr_window_only_bits_min": 150.61449546993776,
+      "itr_plus_1s_overhead_bits_min": 75.30724773496888
+    },
+    {
+      "method": "trca",
+      "channels": 6,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.9714285714285713,
+      "itr_window_only_bits_min": 79.41560381255294,
+      "itr_plus_1s_overhead_bits_min": 52.9437358750353
+    },
+    {
+      "method": "trca",
+      "channels": 6,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 0.9928571428571429,
+      "itr_window_only_bits_min": 55.03535343062445,
+      "itr_plus_1s_overhead_bits_min": 41.27651507296834
+    },
+    {
+      "method": "trca",
+      "channels": 8,
+      "window_s": 0.5,
+      "participants": 10,
+      "accuracy": 0.6714285714285715,
+      "itr_window_only_bits_min": 156.43601848422514,
+      "itr_plus_1s_overhead_bits_min": 52.14533949474172
+    },
+    {
+      "method": "trca",
+      "channels": 8,
+      "window_s": 1.0,
+      "participants": 10,
+      "accuracy": 0.9571428571428571,
+      "itr_window_only_bits_min": 150.23938763035198,
+      "itr_plus_1s_overhead_bits_min": 75.11969381517599
+    },
+    {
+      "method": "trca",
+      "channels": 8,
+      "window_s": 2.0,
+      "participants": 10,
+      "accuracy": 0.9857142857142858,
+      "itr_window_only_bits_min": 81.3377882542435,
+      "itr_plus_1s_overhead_bits_min": 54.22519216949568
+    },
+    {
+      "method": "trca",
+      "channels": 8,
+      "window_s": 3.0,
+      "participants": 10,
+      "accuracy": 1.0,
+      "itr_window_only_bits_min": 56.14709844115208,
+      "itr_plus_1s_overhead_bits_min": 42.11032383086406
+    }
+  ],
+  "limits": [
+    "First ten participants only; includes eight experienced users",
+    "Seven-target subset of a 40-target lab task, not all 40 targets",
+    "No idle/rest data; no asynchronous false-activation or dwell/confirmation benchmark",
+    "No consumer dry-electrode or browser rendering validation",
+    "ITR assumes independent equiprobable selections and symmetric errors; window-only is optimistic; +1s still excludes variable human confirmation/dwell",
+    "TRCA is calibrated within subject, not cross-subject zero-shot; headline across configurations is exploratory"
+  ],
+  "decoder_implementation": "Compact CCA/FBCCA; TRCA uses bounded circular lag matching, not published ensemble TRCA."
+}

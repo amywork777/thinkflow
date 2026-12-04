@@ -8277,3 +8277,18 @@ MNE refused cropping a lazy epoch. Fixed by loading only the selected single tri
 ```
 
 I001 interpretation: The public one-participant Inner Speech pilot scored **30% (12/40) test accuracy versus 25% chance**; 95% binomial interval 16.6–46.5%, one-sided p=0.285. This is **not convincing evidence above chance**. Twenty shuffled-training-label controls averaged 24.75%. Session counts were 79/80/40 train/validation/test after one training trial failed the fixed quality check. This uses 128 laboratory channels and four imagined direction words, not a personal AI-intent vocabulary or dry-electrode headset. [Full results](results/intent-benchmark.json).
+
+## SSVEP-001 — seven-target laboratory pilot
+
+Predeclared subjects 1–10; seven targets 8.2–14.2 Hz; first 4 blocks TRCA training, final 2 blocks test for all methods; fixed +140ms latency after 500ms pre-stimulus
+
+48 configurations × 10 participants; individual metrics and predictions in `results/ssvep-runs.jsonl`, aggregates in `results/ssvep-benchmark.json`. All windows/channel sets retained; no benchmark test threshold optimization.
+
+### SSVEP engineering checks and failures
+
+- Nine synthetic unit checks cover all target frequencies in CCA/FBCCA, TRCA/calibration gates, bad-signal advice, dwell resets, ITR limits, confirmation nonce, timing and rest. No personal data used.
+- Connected browser discovery returned no browsers. A fresh-profile headless Chrome test checks the static synthetic UI, never enabling flicker. Initial confirmation wait timed out; a repeat passed without loosening real display guards. A later quality check did not populate during a fixed 500 ms wait; changed the test to wait for an explicit UI result and exempted only the generated synthetic signal from host timestamp interval jitter (real EEG gap checks remain enforced). Synthetic injected samples use a uniform sample grid and always abstain.
+- Full unittest discovery initially imported the optional CLI UI-check script as a test and rejected unittest arguments. Renamed it `check_ui.py`; no decoder or benchmark changes.
+- Added UI operation locking and cancellation generations to prevent overlapping calibration/start actions. Hardware, photodiode timing and actual flicker response remain untested.
+
+Final SSVEP verification: all 24 unit tests passed; corrected headless static UI check passed, including quality rows, warning gate, synthetic target → dwell → separate confirmation, synthetic abstention, CSRF rejection and Escape. Screenshots are synthetic and static. No actual flicker, human EEG or private vocabulary was used in UI validation.

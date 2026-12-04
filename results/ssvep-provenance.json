@@ -1,0 +1,86 @@
+{
+  "dataset": "Wang et al. Tsinghua SSVEP Benchmark",
+  "paper": "https://doi.org/10.1109/TNSRE.2016.2627556",
+  "license_review": "Original paper explicitly offers dataset freely to the BCI community; original Readme has no explicit license text. NEMAR derivative nm000126 is CC BY 4.0. This evaluation downloads original files for research, redistributes neither EEG nor archives, and does not relicense them as MIT.",
+  "license_reference": "https://www.nemar.org/dataset/nm000126",
+  "files": [
+    {
+      "file": "Readme.txt",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/Readme.txt",
+      "sha256": "3bf106f1901a2ce2c7c309fee948eb13a692597a00e23cbc8d8b9ae170988e69",
+      "bytes": 2976
+    },
+    {
+      "file": "Freq_Phase.mat",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/Freq_Phase.mat",
+      "sha256": "6059f712688ec9e5df0beace9244dc0a4b03c418dacdef86bac50cf2b95f71b5",
+      "bytes": 366
+    },
+    {
+      "file": "64-channels.loc",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/64-channels.loc",
+      "sha256": "da8c1d84451930234392b9283fccffb7994d69ed97bb452c6927613bb33c3ab0",
+      "bytes": 1982
+    },
+    {
+      "file": "S1.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S1.mat.7z",
+      "sha256": "2e72ca82202ad82268c45a204cc19ae9df6e4866c62b4ecd1e2a367ec14f601e",
+      "bytes": 105644644
+    },
+    {
+      "file": "S2.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S2.mat.7z",
+      "sha256": "119811b9d12f6fb865b4e9436f688208344405282d9621a1691349972f0f73fa",
+      "bytes": 105466798
+    },
+    {
+      "file": "S3.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S3.mat.7z",
+      "sha256": "3c6addba14c5515f60d2efa8d2c7449f3f6a25fba735bb7d3861cd3187504e83",
+      "bytes": 105557028
+    },
+    {
+      "file": "S4.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S4.mat.7z",
+      "sha256": "6ba7ae965ac5f1c3df08c5e1497c3f48f03deb112078521d580ee484d3d714a6",
+      "bytes": 104763397
+    },
+    {
+      "file": "S5.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S5.mat.7z",
+      "sha256": "120e6b5f7822095484730f0c180cea2c71503f4fa0bf47003d14db5c1b524566",
+      "bytes": 105723352
+    },
+    {
+      "file": "S6.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S6.mat.7z",
+      "sha256": "8ed4971187a07b6223cc1f0739bd5bbe6501b15ad231cc0597debba4a423cd3f",
+      "bytes": 105800531
+    },
+    {
+      "file": "S7.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S7.mat.7z",
+      "sha256": "dea154a7b4a025ae645bf812cda77db3709e713813aefabc8babe029c87aa28e",
+      "bytes": 105097049
+    },
+    {
+      "file": "S8.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S8.mat.7z",
+      "sha256": "e8eec0350ee02d6d5f8db44c316be16ad839db728446de077f263fad1ee57ab4",
+      "bytes": 105615751
+    },
+    {
+      "file": "S9.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S9.mat.7z",
+      "sha256": "45ec6d9798b5dab85c3a4953f393d6d762e95eac44bf1b981947b7449e0ae4f8",
+      "bytes": 105499782
+    },
+    {
+      "file": "S10.mat.7z",
+      "source": "https://bci.med.tsinghua.edu.cn/upload/yijun/S10.mat.7z",
+      "sha256": "a21e8caa427d99405bcca8da58f174dd26872958afcb2b3f7c04e6c2ec2f2b18",
+      "bytes": 105637185
+    }
+  ]
+}

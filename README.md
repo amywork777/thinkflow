@@ -1,5 +1,36 @@
 # Thinkflow
 
+**An EEG intent picker: look, dwell, confirm.** Thinkflow uses SSVEP responses to visible targets to suggest a small set of intents. It is an explicit gaze-at-flicker selection interface, not mind reading. Personal vocabulary and calibration stay local.
+
+![Synthetic SSVEP picker, flicker off](results/ssvep-ui/picker.png)
+
+**Photosensitive epilepsy warning:** flashing stimuli can trigger seizures, migraine or discomfort. Do not use flicker with photosensitive epilepsy or a history of light-triggered seizures. Stop if uncomfortable. The 60 Hz frame-based option describes display scheduling, **not medical safety**. Flicker is off by default; the synthetic demo works without enabling it. [Safety source](https://www.epilepsy.com/what-is-epilepsy/seizure-triggers/photosensitivity).
+
+```sh
+./thinkflow picker --board synthetic
+# Open http://127.0.0.1:8765. Start picker, then click a synthetic target; no flicker needed.
+# Real hardware (untested), after wiring and driver checks:
+./thinkflow picker --board cyton --serial-port /dev/cu.YOUR_DONGLE \
+  --channels O1:1,O2:2,Oz:3,POz:4,PO7:5,PO8:6 --vocab ~/.thinkflow/personal_vocab.json
+```
+
+Check electrode contact → short prompted calibration with rest trials → threshold and 1.5-second dwell → separate click confirmation. Low confidence abstains. Rest/Escape stops; nothing auto-executes. CCA, FBCCA and a phase-tolerant TRCA variant are implemented. Board adapters cover Cyton/Ganglion, Cerelog's vendor BrainFlow fork, PiEEG's Raspberry Pi SPI build, IronBCI-32 and BrainFlow streaming. Only synthetic acquisition is tested; drivers are not interchangeable.
+
+**Measured offline FBCCA, two-second windows:**
+
+| Channels | Accuracy | Chance | Estimated ITR, +1 s overhead |
+|---:|---:|---:|---:|
+| 2 | 72.9% | 14.3% | 28.4 bits/min |
+| 4 | 93.6% | 14.3% | 47.7 bits/min |
+| 6 | 92.1% | 14.3% | 46.0 bits/min |
+| 8 | 95.0% | 14.3% | 49.0 bits/min |
+
+![Offline SSVEP accuracy and estimated ITR by channel count](results/ssvep-window-channels.png)
+
+These are **seven-target laboratory results for ten participants**, with only 14 held-out trials per person; eight were experienced users. They exclude rest rejection, live display timing, dwell and human confirmation. ITR is a model-based estimate, not measured user throughput. Dry-electrode/headset accuracy remains unknown. All 0.5/1/2/3-second and 2/4/6/8-channel comparisons, including failures, are preserved. [Full results](ssvep/RESULTS.md) · [Setup, frequencies, calibration, privacy and board requirements](ssvep/README.md).
+
+## Earlier visual-concept and imagined-intent research
+
 Visual-concept retrieval from EEG, plus a concealed-lining beanie/cap hardware prototype. Public source: [amywork777/thinkflow](https://github.com/amywork777/thinkflow).
 
 **This is not mind reading.** The measured task is retrieving concepts from stimulus-locked laboratory recordings of people viewing images. Consumer dry-electrode decoding, free thoughts, intent and emotions are not demonstrated.
