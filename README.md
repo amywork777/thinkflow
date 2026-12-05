@@ -16,7 +16,9 @@
 
 Check electrode contact → short prompted calibration with rest trials → threshold and 1.5-second dwell → separate click confirmation. Low confidence abstains. Rest/Escape stops; nothing auto-executes. CCA, FBCCA and a phase-tolerant TRCA variant are implemented. Board adapters cover Cyton/Ganglion, Cerelog's vendor BrainFlow fork, PiEEG's Raspberry Pi SPI build, IronBCI-32 and BrainFlow streaming. Only synthetic acquisition is tested; drivers are not interchangeable.
 
-**Measured offline FBCCA, two-second windows:**
+**Measured offline FBCCA, two-second windows (laboratory electrodes):**
+
+**Wearable (dry headset): not measured.**
 
 | Channels | Accuracy | Chance | Estimated ITR, +1 s overhead |
 |---:|---:|---:|---:|
@@ -107,9 +109,11 @@ Completed **188 numerical experiments** across ten participants. The best observ
 
 | Evaluation | Model | Top 1 | Top 5 | Top 10 |
 |---|---|---:|---:|---:|
-| Within subject | NICE-style, augmented (lab17) | 8.24% | 28.40% | 43.04% |
-| Across subjects | NICE-style, augmented (lab17) | 4.47% | 16.88% | 28.52% |
+| Within subject (laboratory electrodes) | NICE-style, augmented (lab17) | 8.24% | 28.40% | 43.04% |
+| Across subjects (laboratory electrodes) | NICE-style, augmented (lab17) | 4.47% | 16.88% | 28.52% |
 | Chance, 100 candidates | Random ranking | 1% | 5% | 10% |
+
+**Wearable (dry headset): not measured.** Cyton8/Ganglion4 ablations are **lab-electrode subsets, not wearable accuracy**; their board-style names do not indicate measurements from those boards or a dry headset.
 
 These are **four-repeat laboratory photo averages**, with 100 held-out candidate concepts and 1,000 examples per participant. They are not single-trial wearable results. Full comparisons and participant-bootstrap intervals: [research-summary.json](results/research-summary.json). Every completed run and recorded failure: [EXPERIMENTS.md](EXPERIMENTS.md).
 
